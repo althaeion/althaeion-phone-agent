@@ -1,0 +1,28 @@
+# Althaeion Agent (a fork of Poki): the unsigned iPhone app, built on a GitHub-hosted Mac. MANUAL ONLY (Actions > Run
+# workflow) so nothing runs on push. It is signed when it is installed over USB with the person's own Apple account.
+# Poki's own workflows are kept, unused, in .github/workflows-poki/ (they target the author's runners and releases).
+name: Althaeion Agent IPA
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  app:
+    runs-on: macos-26
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - id: build
+        uses: ./.github/actions/build-ipa
+        with:
+          version: "0.1.0"
+          build: ${{ github.run_number }}
+          editions: external
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Althaeion-Agent-unsigned
+          path: out/
+          if-no-files-found: error
