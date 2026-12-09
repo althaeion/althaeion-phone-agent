@@ -5,13 +5,15 @@ name: Althaeion Agent IPA
 
 on:
   workflow_dispatch:
+    inputs:
+      runner: { description: "GitHub-hosted macOS image with Xcode 27 (iOS SDK 27.1+)", required: false, default: macos-27 }
 
 permissions:
   contents: read
 
 jobs:
   app:
-    runs-on: macos-26
+    runs-on: ${{ inputs.runner }}
     timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
