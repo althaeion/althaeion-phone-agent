@@ -28,3 +28,8 @@ jobs:
           name: Althaeion-Agent-unsigned
           path: out/
           if-no-files-found: error
+      - name: Show the end of the build logs (on failure)
+        if: failure()
+        run: |
+          for f in build/app-*.log; do [ -f "$f" ] && { echo "=== $f"; tail -n 150 "$f"; }; done
+          xcodebuild -resolvePackageDependencies -project native/ios-app/PokiExternal.xcodeproj -scheme Poki 2>&1 | tail -n 60 || true
