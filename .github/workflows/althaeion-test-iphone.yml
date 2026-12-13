@@ -47,10 +47,10 @@ jobs:
       - name: Boot a simulator
         run: |
           UDID=$(xcrun simctl list devices available -j | python3 -c "
-          import json, sys
+          import json, re, sys
           d = json.load(sys.stdin)['devices']
-          sdk = tuple(int(v) for v in sys.argv[1].split('.'))
-          def version(r): return tuple(int(v) for v in r.rsplit('iOS-', 1)[1].split('-'))
+          sdk = tuple(int(v) for v in re.findall(r'\d+', sys.argv[1]))
+          def version(r): return tuple(int(v) for v in re.match(r'(\d+(?:-\d+)*)', r.rsplit('iOS-', 1)[1]).group(1).split('-'))  # Xcode 27 ids end in -iPhone19
           runtimes = sorted((r for r in d if 'iOS-' in r and version(r) <= sdk), key=version, reverse=True)
           phones = [x for r in runtimes for x in d[r] if x['name'].startswith('iPhone')]
           pro = [x for x in phones if 'Pro' in x['name'] and 'Max' not in x['name']]
@@ -90,7 +90,7 @@ jobs:
           echo "--- model requests"; cat build/model-requests.jsonl || true
           echo "--- probe"; cat build/inprocess-probe.json || true
           python3 - <<'PY'
-          import json, sys
+          import json, re, sys
           probe = json.load(open("build/inprocess-probe.json"))
           steps = {e.get("step"): e for e in probe}
           requests = [json.loads(l) for l in open("build/model-requests.jsonl")]
