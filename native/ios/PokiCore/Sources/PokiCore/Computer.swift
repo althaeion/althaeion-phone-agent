@@ -1258,7 +1258,9 @@ final class Computer: @unchecked Sendable {
     func actionCap(_ action: JSON) -> Double {
         // A routine's steps each have their own time inside it; the run as a whole has the call's.
         if action["run"] != nil || action["path"] != nil { return max(config.actionCap, config.toolDeadline - config.readTimeout - 1) }
-        if action["launch"] != nil { return max(config.actionCap, action["launch"]?["fresh"]?.bool == true ? 14 : 9) }
+        // Althaeion 13/12: a first activation took 13 to 19 s on a cold simulator (CI runs 49114084632..49132269428), past 9 s:
+        // the whole call has toolDeadline (25 s), so a launch may use what the read and a margin leave (20 s).
+        if action["launch"] != nil { return max(config.actionCap, config.toolDeadline - config.readTimeout - 1) }
         if action["scroll_to"] != nil { return max(config.actionCap, Self.scrollCap) }
         if action["type"] != nil { return max(config.actionCap, 9) }
         if action["wait_until"] != nil { return max(config.actionCap, min(10, max(0.2, (action["wait_until"]?["ms"]?.double ?? 3000) / 1000)) + 1.5) }
