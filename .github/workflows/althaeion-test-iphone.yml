@@ -102,6 +102,9 @@ jobs:
           within 60 xcrun simctl launch "$UDID" app.althaeion.agent > /dev/null || true
           sleep 5
           within 60 xcrun simctl io "$UDID" screenshot build/sessions-after.png > /dev/null || true
+          # 13/12: a second picture later, so a slow launch curtain is told apart from an empty screen.
+          sleep 15
+          within 60 xcrun simctl io "$UDID" screenshot build/sessions-after-20s.png > /dev/null || true
           within 30 xcrun simctl terminate "$UDID" app.althaeion.agent || true
           kill $MOCK 2>/dev/null || true
           echo "--- model requests"; cat build/model-requests.jsonl || true
@@ -149,5 +152,6 @@ jobs:
             build/model-requests.jsonl
             build/agent-chat.log
             build/sessions-after.png
+            build/sessions-after-20s.png
             build/*.ips
 
