@@ -519,5 +519,5 @@ enum AppPickerGlass {
     }
 
     /// Poki light blue highlight for matched `@` prefixes and alphabet index letters.
-    static let highlightBlue = Color(light: 0x0177FD, dark: 0x7CC0FF)
+    static let highlightBlue = Color(light: 0xFF5C93, dark: 0xFF8FB4)
 }

@@ -311,8 +311,8 @@ struct TaskCardSkillRainbow: Equatable {
         Stop(hex: 0xFFB347, location: 0.20),
         Stop(hex: 0xF7E26B, location: 0.38),
         Stop(hex: 0x6EE7A0, location: 0.56),
-        Stop(hex: 0x5AA9FF, location: 0.76),
-        Stop(hex: 0xB48CFF, location: 1.00),
+        Stop(hex: 0xFF5A91, location: 0.76),
+        Stop(hex: 0xFF8CB2, location: 1.00),
     ]
 
     static let lightStops: [Stop] = [
@@ -320,7 +320,7 @@ struct TaskCardSkillRainbow: Equatable {
         Stop(hex: 0xF76B15, location: 0.20),
         Stop(hex: 0xD6A000, location: 0.38),
         Stop(hex: 0x30A46C, location: 0.56),
-        Stop(hex: 0x0090FF, location: 0.76),
+        Stop(hex: 0xFF0055, location: 0.76),
         Stop(hex: 0x8E4EC6, location: 1.00),
     ]
 
@@ -402,7 +402,7 @@ private struct TaskCardSkillLine: View {
             text
                 .padding(.horizontal, 6)
                 .padding(.vertical, 2)
-                .background(Color(hex: 0x071738).opacity(0.86), in: RoundedRectangle(cornerRadius: 6, style: .continuous))
+                .background(Color(hex: 0x380717).opacity(0.86), in: RoundedRectangle(cornerRadius: 6, style: .continuous))
         } else {
             text
         }

@@ -386,6 +386,12 @@
             "state": "translated",
             "value": "在「%2$@」中%1$@。開啟 Althaeion 允許或拒絕。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ in %@. Open Althaeion to allow or deny."
+          }
         }
       }
     },
@@ -433,6 +439,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "在「%2$lld」中%1$@。開啟 Althaeion 允許或拒絕。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ in %lld. Open Althaeion to allow or deny."
           }
         }
       }
@@ -548,6 +560,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Althaeion 的%@已關閉。請在「設定 › Althaeion」中開啟。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ is off for Althaeion. Turn it on in Settings › Althaeion."
           }
         }
       }
@@ -1916,6 +1934,12 @@
             "state": "translated",
             "value": "在「%2$@」中%1$lld。開啟 Althaeion 允許或拒絕。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld in %@. Open Althaeion to allow or deny."
+          }
         }
       }
     },
@@ -1963,6 +1987,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "在「%2$lld」中%1$lld。開啟 Althaeion 允許或拒絕。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld in %lld. Open Althaeion to allow or deny."
           }
         }
       }
@@ -3071,6 +3101,12 @@
             "state": "translated",
             "value": "**同一時間只能有一個 VPN。**關閉 LocalDevVPN、StosVPN 和 內建本機連線。iOS 只執行一個，最後啟動的那個生效。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "**Only one VPN at a time.** Turn off LocalDevVPN, StosVPN and Althaeion’s built-in connection. iOS runs one and the last one started wins."
+          }
         }
       }
     },
@@ -3086,6 +3122,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "**如果狀態顯示「本機連線已開啟」但 Althaeion 仍無法連線，請重新配對。**此時路由正常，被手機拒絕的是配對。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "**Pair again if the status says Loopback Is On but Althaeion cannot connect.** The route works then, and the pairing is what the phone refuses."
           }
         }
       }
@@ -3584,6 +3626,12 @@
             "state": "translated",
             "value": "一個只屬於 Althaeion 的 4 到 8 位 PIN。兩種解鎖方式始終保留一種。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A PIN of 4 to 8 digits that belongs to Althaeion alone. One of the two ways in always stays on."
+          }
         }
       }
     },
@@ -3703,6 +3751,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "免費 Apple 帳號為 Althaeion 簽名 7 天。在這裡登入後，Althaeion 會自行續期。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A free Apple Account signs Althaeion for 7 days. Signed in here, Althaeion renews itself."
           }
         }
       }
@@ -3940,6 +3994,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "一顆星標能幫助更多人發現 Althaeion。感謝你的參與。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A star helps other people find Althaeion. Thank you for being part of it."
           }
         }
       }
@@ -4655,6 +4715,12 @@
             "state": "translated",
             "value": "先在上一頁用「取得捷徑」加入 Althaeion Loopback，並在詢問時選擇你的 VPN App。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add Althaeion Loopback with Get the Shortcut on the page before, and choose your VPN app when it asks."
+          }
         }
       }
     },
@@ -5000,6 +5066,12 @@
             "state": "translated",
             "value": "新增 Althaeion 鍵盤"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add the Althaeion Keyboard"
+          }
         }
       }
     },
@@ -5031,6 +5103,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "在客戶端中將此地址新增為遠端 MCP 伺服器。Althaeion 執行期間，任何持有此地址的人都能控制此 iPhone。請妥善保管，如有洩露請在此處撤銷。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add this URL as a remote MCP server in your client. Anyone with this link can control this iPhone while Althaeion is running. Keep it private, and revoke it here if compromised."
           }
         }
       }
@@ -5169,6 +5247,12 @@
             "state": "translated",
             "value": "新增金鑰以開始與 Althaeion 對話"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add your key to chat with Althaeion"
+          }
         }
       }
     },
@@ -5280,6 +5364,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "iPhone 重新啟動後，請先手動解鎖一次，Althaeion 才能自動解鎖。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "After restarting your iPhone, unlock it once yourself before Althaeion can unlock it automatically."
           }
         }
       }
@@ -6066,6 +6156,12 @@
             "state": "translated",
             "value": "允許 Althaeion Runner 操作其他 App。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Allows Althaeion Runner to control other apps."
+          }
         }
       }
     },
@@ -6081,6 +6177,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "允許 Althaeion 控制其他 App。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Allows Althaeion to control other apps."
           }
         }
       }
@@ -6142,6 +6244,12 @@
             "state": "translated",
             "value": "允許 Althaeion 使用此 iPhone 的開發者服務。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Allows Althaeion to use this iPhone’s developer services."
+          }
         }
       }
     },
@@ -6157,6 +6265,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "允許此 iPhone 執行 Althaeion Runner。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Allows this iPhone to run Althaeion Runner."
           }
         }
       }
@@ -6460,6 +6574,12 @@
             "state": "translated",
             "value": "實驗功能。只有在這裡開始後，Althaeion 才會讀取前景 App 的文字，並只保存在這台 iPhone 上。開始後請離開 Althaeion。時間到、iPhone 鎖定，或 iOS 結束 Althaeion 的背景時間時，讀取就會停止。密碼欄不會被讀取，也不會傳送到任何地方。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "An experiment. Althaeion reads the text of the app in front only after you start here, and keeps it on this iPhone. Leave Althaeion after starting. A run ends when its time is up, when the iPhone locks, or when iOS ends Althaeion's time in the background. Password fields are left out, and nothing is sent anywhere."
+          }
         }
       }
     },
@@ -6475,6 +6595,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "較舊的傳輸方式，位址以 /sse 結尾時會自動選擇。Althaeion 暫不支援。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "An older transport, chosen by itself when the address ends in /sse. Althaeion can’t use it yet."
           }
         }
       }
@@ -6814,6 +6940,12 @@
             "state": "translated",
             "value": "任何支援 OpenAI Responses API 或 Chat Completions API 的伺服器。如有金鑰，Althaeion 只會把它傳送到這個服務的位址。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Any server that speaks the OpenAI Responses API or chat completions API. Althaeion sends the key, if any, only to this service’s addresses."
+          }
         }
       }
     },
@@ -6829,6 +6961,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "任何支援 OpenAI chat completions API 的伺服器。如有金鑰，Althaeion 只會將其傳送到此地址。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Any server that speaks the OpenAI chat completions API. Althaeion sends the key, if any, only to this address."
           }
         }
       }
@@ -7335,6 +7473,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "操作確認決定 Althaeion 和智慧體無需你確認就能做什麼。螢幕記錄也在「感知」頁面中。活動記錄保存每一步操作、每次確認和每次螢幕理解變化。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Approvals decide what Althaeion and agents may do without you. Screen History is also on the Senses page. The Activity Log keeps every step, approval and observing change."
           }
         }
       }
@@ -7854,6 +7998,12 @@
             "state": "translated",
             "value": "問 Althaeion"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ask Althaeion"
+          }
         }
       }
     },
@@ -8141,6 +8291,12 @@
             "state": "translated",
             "value": "自動推理會為 Althaeion 認得的推理模型開啟，例如 GPT-6.1 Sol。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automatic reasoning is on for models Althaeion knows as reasoning models, such as GPT-6.1 Sol."
+          }
         }
       }
     },
@@ -8322,6 +8478,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "離開應用程式時也可在通知中回覆。外部智慧體無對話介面，會顯示「允許」或「不允許」。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Away from Althaeion you can answer from the notification. Outside agents have no chat, so their steps ask with Allow and Don’t Allow."
           }
         }
       }
@@ -8531,6 +8693,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "適中。在 Althaeion 自己的聊天中，某一步直接服務於你的要求時，聊天模型會批准。其餘的會詢問你。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Balanced. Your chat model approves a step in Althaeion’s own chat when it directly serves what you asked for. You are asked about the rest."
           }
         }
       }
@@ -9420,6 +9588,12 @@
             "state": "translated",
             "value": "在 Althaeion 的卡片裡更改：輕點對話頂部 Althaeion 的頭像。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Change it on Althaeion’s card: tap Althaeion’s picture at the top of the chat."
+          }
         }
       }
     },
@@ -9452,6 +9626,12 @@
             "state": "translated",
             "value": "可在 Althaeion 選單中切換對話模型：點一下首頁頭像或對話頂部名稱即可開啟選單。輸入框聽寫無需帳號。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Change the chat model in Althaeion’s menu. Tap the picture on the home page or the name in a conversation. Dictation in the message field needs no account."
+          }
         }
       }
     },
@@ -9467,6 +9647,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "在 Althaeion 的卡片裡更換聊天模型：輕點對話頂部 Althaeion 的頭像。輸入框聽寫不需要帳戶。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Change the chat model on Althaeion’s card: tap Althaeion’s picture at the top of the chat. Dictation in the message field needs no account."
           }
         }
       }
@@ -9533,6 +9719,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "變更立即生效，自 Althaeion 的下一步操作開始。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Changes apply right away, starting from Althaeion’s next step."
           }
         }
       }
@@ -10028,6 +10220,12 @@
             "state": "translated",
             "value": "請前往「配置 › 配對」檢查開發者磁碟映像狀態，Althaeion 會自動重試。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Check the developer disk image status in Althaeion Setup → Pairing. Althaeion retries automatically."
+          }
         }
       }
     },
@@ -10043,6 +10241,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "請前往「配置 › 本機連線」檢查本機連線，Althaeion 會自動重試。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Check the local developer connection in Althaeion Setup → Loopback. Althaeion retries automatically."
           }
         }
       }
@@ -10097,6 +10301,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "請檢查伺服器位址和連接埠。如果使用 Tailscale，請確認這部 iPhone 已連線至 Tailscale。啟動 Althaeion 的本機 VPN 可能會中斷 Tailscale 連線。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Check the server address and port. If you use Tailscale, make sure it’s connected on this iPhone. Starting Althaeion’s local VPN can disconnect it."
           }
         }
       }
@@ -10436,6 +10646,12 @@
             "state": "translated",
             "value": "選擇 Althaeion Loopback 作為要執行的捷徑。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose Althaeion Loopback as the shortcut to run."
+          }
         }
       }
     },
@@ -10491,6 +10707,12 @@
             "state": "translated",
             "value": "選擇模型，以及 Althaeion 行動前如何徵求你的同意"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose a model and how Althaeion asks before acting"
+          }
         }
       }
     },
@@ -10524,6 +10746,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "從服務中選擇模型，或手動輸入模型 ID。對於 Althaeion 認識的推理模型（例如 GPT-6.1 Sol），「自動」會開啟推理。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose a model from the service, or enter its ID manually. Automatic reasoning is on for models Althaeion knows as reasoning models, such as GPT-6.1 Sol."
           }
         }
       }
@@ -10857,6 +11085,12 @@
             "state": "translated",
             "value": "清除後無法復原。清除前 Althaeion 會要求驗證%@。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clearing cannot be undone. Althaeion asks for %@ before it clears."
+          }
         }
       }
     },
@@ -11031,6 +11265,12 @@
             "state": "translated",
             "value": "回到 Althaeion，並保持 Shadowrocket 連線。下方狀態會自行變為「本機連線已開啟」。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Come back to Althaeion and keep Shadowrocket connected. The status below turns to Loopback Is On by itself."
+          }
         }
       }
     },
@@ -11125,6 +11365,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "透過 Althaeion Setup 安裝了 Althaeion MCP 的電腦。新電腦在你於此處開啟前無法操作這台 iPhone。關閉後，它會在下一步時停止。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Computers with Althaeion MCP from Althaeion Setup. A new computer can’t act on this iPhone until you turn it on here. Turning one off stops it at its next step."
           }
         }
       }
@@ -11857,6 +12103,12 @@
             "state": "translated",
             "value": "連接器讓 Althaeion 直接使用一項服務，無需打開它的 App。在訊息中用 @ 提及即可。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connectors let Althaeion use a service directly, without opening its app. Mention one with @ in a message."
+          }
         }
       }
     },
@@ -12322,6 +12574,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "無法連線到 %@ 上的 Mac。請確認 Althaeion CLI 正在同一網路下執行。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Could not connect to Mac at %@. Make sure Althaeion CLI is running on the same network."
           }
         }
       }
@@ -12850,6 +13108,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "自訂 Althaeion"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Customize Althaeion"
           }
         }
       }
@@ -13635,6 +13899,12 @@
             "state": "translated",
             "value": "聽寫傳送給 %@，Althaeion 會朗讀回答"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dictation to %@, Althaeion reads the answer aloud"
+          }
         }
       }
     },
@@ -13673,6 +13943,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "聽寫傳送給 %lld，Althaeion 會朗讀回答"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dictation to %lld, Althaeion reads the answer aloud"
           }
         }
       }
@@ -14952,6 +15228,12 @@
             "state": "translated",
             "value": "輸入 4 位或 6 位 iPhone 鎖定畫面密碼。Althaeion 只在鎖定畫面上使用它。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enter your 4- or 6-digit iPhone passcode. Althaeion uses it only on the lock screen."
+          }
         }
       }
     },
@@ -14967,6 +15249,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "按你在鎖定畫面上輸入的方式輸入 iPhone 密碼，數字或字母皆可。Althaeion 只在鎖定畫面上使用它。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enter your iPhone passcode as you type it on the lock screen, numbers or letters. Althaeion uses it only there."
           }
         }
       }
@@ -15051,6 +15339,12 @@
             "state": "translated",
             "value": "請先在「設定 › 遠端連線服務」中輸入你的遠端連線服務地址。Althaeion 沒有預設遠端連線服務。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enter your relay's address first (Settings › Relay). Althaeion has no default relay."
+          }
         }
       }
     },
@@ -15066,6 +15360,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "請先在「設定 › 智慧體 › 服務位址」中填寫遠端連線服務位址。Althaeion 沒有預設遠端連線服務。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enter your relay’s address first in Settings › Agents › Address. Althaeion has no default relay."
           }
         }
       }
@@ -15190,6 +15490,12 @@
             "state": "translated",
             "value": "Althaeion 在此 iPhone 上的每次輕點、輕掃和按鍵都會列在這裡，無論由誰發起。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Every tap, swipe and keystroke Althaeion makes on this iPhone is listed here, whoever asked for it."
+          }
         }
       }
     },
@@ -15237,6 +15543,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Althaeion 所需的一切都已就緒。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Everything Althaeion needs is in place."
           }
         }
       }
@@ -16687,6 +16999,12 @@
             "state": "translated",
             "value": "完全訪問讓面板能與本機上的 Althaeion 通訊。它不聯網，也不使用剪貼簿。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Full Access lets the panel talk to Althaeion on this iPhone. It has no network access and never uses the clipboard."
+          }
         }
       }
     },
@@ -17090,6 +17408,12 @@
             "state": "translated",
             "value": "正在獲取最新的 Althaeion"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Getting the newest Althaeion"
+          }
         }
       }
     },
@@ -17152,6 +17476,12 @@
             "state": "translated",
             "value": "為 Althaeion 生成訪問此 iPhone 的專屬金鑰。金鑰僅保留在本機上。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gives Althaeion its own key to this iPhone. The key stays on this device."
+          }
         }
       }
     },
@@ -17168,6 +17498,12 @@
             "state": "translated",
             "value": "請在 Althaeion 未執行任務時，前往「設定」>「安裝簽名與更新」進行安裝。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Go to Settings > Signing & Updates to install it when Althaeion isn’t running a task."
+          }
         }
       }
     },
@@ -17183,6 +17519,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "請在 %@ 前前往「設定」>「安裝簽名與更新」為 Althaeion 續期。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Go to Settings > Signing & Updates to renew Althaeion before %@."
           }
         }
       }
@@ -17402,6 +17744,12 @@
             "state": "translated",
             "value": "已交給 Althaeion，%@"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Handed to Althaeion, %@"
+          }
         }
       }
     },
@@ -17417,6 +17765,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "已交給 Althaeion，%lld"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Handed to Althaeion, %lld"
           }
         }
       }
@@ -17905,6 +18259,12 @@
             "state": "translated",
             "value": "Althaeion 如何運作"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How Althaeion Works"
+          }
         }
       }
     },
@@ -17920,6 +18280,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Althaeion 如何透過代理 App 的本機連線連線此 iPhone，以及本機連線關閉時的處理方式。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How Althaeion reaches this iPhone through your proxy app’s loopback, and what it does when that is off."
           }
         }
       }
@@ -18267,6 +18633,12 @@
             "state": "translated",
             "value": "如果 Althaeion 的頁面上沒有「鍵盤」一行，請開啟**設定 › 通用 › 鍵盤 › 鍵盤 › 新增新鍵盤**，選擇 **Althaeion**，然後在列表中輕點它並開啟**允許完全訪問**。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "If Althaeion’s page has no Keyboards row, open **Settings › General › Keyboard › Keyboards › Add New Keyboard**, choose **Althaeion**, then tap it in that list and turn on **Allow Full Access**."
+          }
         }
       }
     },
@@ -18561,6 +18933,12 @@
             "state": "translated",
             "value": "在 Surge 中開啟 Althaeion Device Loopback 模組。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In Surge, turn on the Althaeion Device Loopback module."
+          }
         }
       }
     },
@@ -18630,6 +19008,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "在聊天中輕點波形按鈕即可開始實時對話。Althaeion 會聆聽、操作並朗讀回答。回答後 8 秒內無人說話，或 Althaeion 進入背景（當前步驟完成後），對話會自動結束。輕點「結束」可提前停止。資訊欄裡的麥克風只用於聽寫。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In the chat, the waveform button starts a live conversation. Althaeion listens, acts and answers out loud. It ends by itself 8 seconds after an answer if nobody speaks, and when Althaeion goes to the background (once a running step is done). Tap End to stop sooner. The microphone in the message field only dictates."
           }
         }
       }
@@ -18956,6 +19340,12 @@
             "state": "translated",
             "value": "使用與安裝 Althaeion 相同的工具和 Apple ID 安裝 **Althaeion Runner** (poki-runner-unsigned.ipa)。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Install **Althaeion Runner** (poki-runner-unsigned.ipa) with the same tool and Apple ID you used for Althaeion."
+          }
         }
       }
     },
@@ -19004,6 +19394,12 @@
             "state": "translated",
             "value": "安裝 Althaeion 模組"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Install Althaeion Module"
+          }
         }
       }
     },
@@ -19019,6 +19415,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "安裝 Althaeion 外掛"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Install Althaeion Plugin"
           }
         }
       }
@@ -19036,6 +19438,12 @@
             "state": "translated",
             "value": "安裝 Althaeion Runner"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Install Althaeion Runner"
+          }
         }
       }
     },
@@ -19052,6 +19460,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "用與 Althaeion 相同的簽名工具和 Apple ID 安裝 Althaeion Runner（poki-runner-unsigned.ipa），然後在「設定 › 通用 › VPN 與裝置管理」中信任它的開發者。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Install Althaeion Runner (poki-runner-unsigned.ipa) with the same signing tool and Apple ID as Althaeion, then trust its developer in Settings → General → VPN & Device Management."
           }
         }
       }
@@ -19168,6 +19582,12 @@
             "state": "translated",
             "value": "Althaeion 未在執行任務時才能安裝。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Install is available when Althaeion isn’t running a task."
+          }
         }
       }
     },
@@ -19269,6 +19689,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "安裝時 Althaeion 會短暫關閉。聊天和設定都會保留。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Installing closes Althaeion for a moment. Your chats and setup stay."
           }
         }
       }
@@ -19950,6 +20376,12 @@
             "state": "translated",
             "value": "讓 Althaeion 保持可用"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keep Althaeion Opening"
+          }
         }
       }
     },
@@ -20053,6 +20485,12 @@
             "state": "translated",
             "value": "保持現有 VPN 連線。Althaeion 使用它的本機連線，不開啟 內建本機連線。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keep your existing VPN connected. Althaeion uses its loopback and leaves its own VPN off."
+          }
         }
       }
     },
@@ -20069,6 +20507,12 @@
             "state": "translated",
             "value": "保留你常用的鍵盤。Althaeion 鍵入時會切換到自己的鍵盤，完成後切回你的鍵盤。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keep your usual keyboards. Althaeion switches to its keyboard when it types and back to yours when it is done."
+          }
         }
       }
     },
@@ -20084,6 +20528,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "保留你常用的鍵盤。Althaeion 鍵入時會切換到自己的鍵盤，完成後切回你的鍵盤。完全訪問讓鍵盤面板能與此 iPhone 上的 Althaeion 通訊。它沒有網路訪問許可權，也從不使用剪貼簿。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keep your usual keyboards. Althaeion switches to its keyboard when it types and back to yours when it is done. Full Access lets the panel talk to Althaeion on this iPhone. It has no network access and never uses the clipboard."
           }
         }
       }
@@ -20162,6 +20612,12 @@
             "state": "translated",
             "value": "讓 Althaeion 在背景保持執行。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keeps Althaeion running in the background."
+          }
         }
       }
     },
@@ -20177,6 +20633,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "離開 Wi-⁠Fi 後繼續運作。下次開啟 Althaeion 時生效。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keeps working after you leave Wi-Fi. Applies the next time Althaeion turns on."
           }
         }
       }
@@ -20243,6 +20705,12 @@
             "state": "translated",
             "value": "金鑰和登入資訊儲存在此 iPhone 的鑰匙串中。Althaeion 只會將它們傳送給各自的提供商。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keys and sign-ins stay in this iPhone’s Keychain. Althaeion sends each one only to its own provider."
+          }
         }
       }
     },
@@ -20258,6 +20726,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "金鑰僅儲存在本機鑰匙串中，且僅傳送給對應服務商。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keys stay in this iPhone’s Keychain. Althaeion sends each key only to its own provider."
           }
         }
       }
@@ -20831,6 +21305,12 @@
             "state": "translated",
             "value": "允許 Althaeion 隱藏即時動態"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Let Althaeion Hide the Live Activity"
+          }
         }
       }
     },
@@ -21144,6 +21624,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "正在聆聽。直接說話即可，你停頓時 Althaeion 會回答。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Listening. Just talk and Althaeion answers when you pause."
           }
         }
       }
@@ -21883,6 +22369,12 @@
             "state": "translated",
             "value": "Althaeion 的定位服務已關閉。它改用靜音音訊保持執行，通話或播放其他音訊時 iOS 可能會停止它。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Location Services is off for Althaeion. It keeps itself running with silent audio, which iOS may stop during calls or other audio."
+          }
         }
       }
     },
@@ -22268,6 +22760,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "%@ 上的 Mac 回傳了重新導向，Althaeion 已封鎖此連線。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mac at %@ returned a redirect, which Althaeion blocks."
           }
         }
       }
@@ -22856,6 +23354,12 @@
             "state": "translated",
             "value": "Althaeion 回報使用的記憶：%@"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Memory reported by Althaeion: %@"
+          }
         }
       }
     },
@@ -22915,6 +23419,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "給 Althaeion 發訊息"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Message Althaeion"
           }
         }
       }
@@ -23290,6 +23800,12 @@
             "state": "translated",
             "value": "靜音"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mute Althaeion's voice"
+          }
         }
       }
     },
@@ -23305,6 +23821,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "將 Althaeion 的語音靜音"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mute Althaeion’s Voice"
           }
         }
       }
@@ -23858,6 +24380,12 @@
             "state": "translated",
             "value": "與 Althaeion 新建聊天"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "New Chat with Althaeion"
+          }
         }
       }
     },
@@ -24281,6 +24809,12 @@
             "state": "translated",
             "value": "還沒有 Althaeion Setup？任何 lockdown 配對檔案都可以，pymobiledevice3、jitterbugpair 或 StikPair 都能生成。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No Althaeion Setup yet? Any lockdown pairing file works. pymobiledevice3, jitterbugpair or StikPair make one."
+          }
         }
       }
     },
@@ -24613,6 +25147,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "無需額外 App。Althaeion 只連線此 iPhone。你平常的流量和 DNS 仍走原來的路線。iOS 會將它顯示為 VPN，因此可能會斷開其他 VPN App。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No extra app needed. Althaeion connects only to this iPhone. Your normal traffic and DNS stay on their usual routes. iOS shows it as a VPN, so it may disconnect another VPN app."
           }
         }
       }
@@ -25456,6 +25996,12 @@
             "state": "translated",
             "value": "未獲批准，已跳過此步驟"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not approved, so Althaeion skipped that step"
+          }
         }
       }
     },
@@ -25776,6 +26322,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "這裡還沒有內容。Althaeion 和智慧體在這部 iPhone 上做的事會顯示在這裡。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nothing here yet. What Althaeion and agents do on this iPhone shows up here."
           }
         }
       }
@@ -26110,6 +26662,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "在 Althaeion 的頁面上輕點**鍵盤**。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "On Althaeion’s page, tap **Keyboards**."
           }
         }
       }
@@ -26513,6 +27071,12 @@
             "state": "translated",
             "value": "只加入你信任的開發者提供的連接器。Althaeion 無法核實伺服器工具的作用，也無法知道它們是否會改變。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Only add connectors from developers you trust. Althaeion can’t check what a server’s tools do, or whether they change."
+          }
         }
       }
     },
@@ -26583,6 +27147,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "只保留一個下載的模型，下載這個會移除之前的。下載時請保持 Althaeion 開啟。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Only one downloaded model is kept, and downloading this one removes the one before. Keep Althaeion open while it downloads."
           }
         }
       }
@@ -26687,6 +27257,12 @@
             "state": "translated",
             "value": "在展開的 iPhone 上分割顯示 %1$@ 和 %2$@，然後返回 Althaeion 重試。點一下中間的分隔線即可配對兩個 App，下次可以一起開啟。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open %@ and %@ together on the unfolded iPhone, then return to Althaeion and retry. Pair them with the divider to open them together next time."
+          }
         }
       }
     },
@@ -26718,6 +27294,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "在 Mac 或 PC 上開啟 **Althaeion Setup**，用線纜連線此 iPhone，然後輕點**配對**。iPhone 詢問時請輕點**信任**。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open **Althaeion Setup** on your Mac or PC, connect this iPhone by cable, and tap **Pair**. Tap **Trust** on the iPhone when asked."
           }
         }
       }
@@ -26751,6 +27333,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "開啟**設定 › 通用 › 鍵盤 › 鍵盤 › 新增新鍵盤**，選擇 **Althaeion**。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open **Settings › General › Keyboard › Keyboards › Add New Keyboard** and choose **Althaeion**."
           }
         }
       }
@@ -26802,6 +27390,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "開啟「**設定 › 隱私權與安全性 › 開發者模式**」。安裝 Althaeion Runner 後會顯示此選項。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open **Settings › Privacy & Security › Developer Mode**. It appears once Althaeion Runner is installed."
           }
         }
       }
@@ -27101,6 +27695,12 @@
             "state": "translated",
             "value": "開啟 Althaeion"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Althaeion"
+          }
         }
       }
     },
@@ -27116,6 +27716,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "重新開啟 Althaeion 以開始其他任務"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Althaeion Again to Start Another Task"
           }
         }
       }
@@ -27134,6 +27740,12 @@
             "state": "translated",
             "value": "開啟 Althaeion，重新下載開發者磁碟映像。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Althaeion and download the developer disk image again."
+          }
         }
       }
     },
@@ -27150,6 +27762,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "開啟 Althaeion，讓它下載一次開發者磁碟映像（約 20 MB）。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Althaeion and let it download the developer disk image (about 20 MB), once."
           }
         }
       }
@@ -27669,6 +28287,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "開啟並輕點「連線」，然後回到 Althaeion。它可能會斷開其他 VPN App。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open it and tap Connect, then return to Althaeion. It may disconnect another VPN app."
           }
         }
       }
@@ -28807,6 +29431,12 @@
             "state": "translated",
             "value": "正在打包已安裝的 Althaeion"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Packing the installed Althaeion"
+          }
         }
       }
     },
@@ -29745,6 +30375,12 @@
             "state": "translated",
             "value": "寬鬆。在 Althaeion 自己的聊天中，除非某一步明顯與你的要求無關或你已拒絕，否則聊天模型會批准。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Permissive. Your chat model approves a step in Althaeion’s own chat unless it clearly has nothing to do with what you asked, or you said no."
+          }
         }
       }
     },
@@ -29846,6 +30482,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "選擇「Althaeion Loopback」，然後點一下「完成」。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pick Althaeion Loopback, then tap Done."
           }
         }
       }
@@ -30010,6 +30652,12 @@
             "state": "translated",
             "value": "將相機對準電腦上 Althaeion Setup 顯示的二維碼。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Point the camera at the code Althaeion Setup shows on your computer."
+          }
         }
       }
     },
@@ -30022,6 +30670,12 @@
           }
         },
         "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion"
+          }
+        },
+        "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Althaeion"
@@ -30130,6 +30784,12 @@
             "state": "translated",
             "value": "Althaeion 即將過期"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion Expires Soon"
+          }
         }
       }
     },
@@ -30146,6 +30806,12 @@
             "state": "translated",
             "value": "Althaeion 已關閉"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion Is Off"
+          }
         }
       }
     },
@@ -30161,6 +30827,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Althaeion 鍵盤"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion Keyboard"
           }
         }
       }
@@ -30200,6 +30872,12 @@
             "state": "translated",
             "value": "Althaeion MCP"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion MCP"
+          }
         }
       }
     },
@@ -30212,6 +30890,12 @@
           }
         },
         "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion PIN"
+          }
+        },
+        "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Althaeion PIN"
@@ -30232,6 +30916,12 @@
             "state": "translated",
             "value": "Althaeion 續期已就緒"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion Renewal Ready"
+          }
         }
       }
     },
@@ -30247,6 +30937,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Althaeion 需重新啟動才能開啟"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion Restarts to Turn On"
           }
         }
       }
@@ -30286,6 +30982,12 @@
             "state": "translated",
             "value": "Althaeion Runner 已安裝並受信任"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion Runner Is Installed and Trusted"
+          }
         }
       }
     },
@@ -30324,6 +31026,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "已安裝並信任 Althaeion Runner"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion Runner is installed and trusted"
           }
         }
       }
@@ -30409,6 +31117,12 @@
             "state": "translated",
             "value": "這臺 iPhone 連上 Mac 時，Althaeion Setup 會為 Althaeion 續期。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion Setup on your Mac renews Althaeion when this iPhone is connected."
+          }
         }
       }
     },
@@ -30424,6 +31138,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Althaeion 更新已就緒"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion Update Ready"
           }
         }
       }
@@ -30441,6 +31161,12 @@
             "state": "translated",
             "value": "Althaeion 已更新"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion Was Updated"
+          }
         }
       }
     },
@@ -30456,6 +31182,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Althaeion 將關閉以完成更新"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion Will Close to Finish the Update"
           }
         }
       }
@@ -30495,6 +31227,12 @@
             "state": "translated",
             "value": "待處理"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion asks"
+          }
         }
       }
     },
@@ -30510,6 +31248,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Althaeion 在對話中請求確認，收到回覆後繼續執行。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion asks in the chat and proceeds after you reply."
           }
         }
       }
@@ -30549,6 +31293,12 @@
             "state": "translated",
             "value": "待處理：%@"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion asks: %@"
+          }
         }
       }
     },
@@ -30565,6 +31315,12 @@
             "state": "translated",
             "value": "Althaeion 會在安裝簽名到期前 %lld 天自動準備續期，或在有可用更新時提前準備。點一下「安裝」後才會開始安裝。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion automatically prepares a renewal %lld days before signing expires, or prepares an update when one is available. Nothing is installed until you tap Install."
+          }
         }
       }
     },
@@ -30580,6 +31336,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "截圖或錄影時，Althaeion 可以隱藏自己的即時動態。任務結束後，重新打開 Althaeion 即可恢復。核准和交接仍會透過通知提醒。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion can hide its Live Activity for a screenshot or recording. It returns after the task ends and you reopen Althaeion. Approvals and hand-offs still appear in notifications."
           }
         }
       }
@@ -30598,6 +31360,12 @@
             "state": "translated",
             "value": "Althaeion 會隨著了解更新這一頁，但不會改動你鎖定的行。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion can rewrite this page as it learns, but never a line you locked."
+          }
         }
       }
     },
@@ -30614,6 +31382,12 @@
             "state": "translated",
             "value": "Althaeion 仍可運作，螢幕上會顯示 iOS 的運行提示條。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion can still work, with iOS’s automation banner on screen."
+          }
         }
       }
     },
@@ -30629,6 +31403,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "傳送任務或智慧體請求時，Althaeion 可在此 iPhone 上點按和輸入。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion can tap and type on this iPhone when you send a task or an agent requests it."
           }
         }
       }
@@ -30647,6 +31427,12 @@
             "state": "translated",
             "value": "Althaeion 了解到新情況時可以更新它。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion can update it when it learns something new."
+          }
         }
       }
     },
@@ -30663,6 +31449,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Althaeion 可以在任何對話中使用這個帳號。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion can use this account in any chat."
           }
         }
       }
@@ -30923,6 +31715,12 @@
             "state": "translated",
             "value": "Althaeion 無法在背景保持執行"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion can’t stay on in the background"
+          }
         }
       }
     },
@@ -31005,6 +31803,12 @@
             "state": "translated",
             "value": "Althaeion 還不能完全工作"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion can’t work fully yet"
+          }
         }
       }
     },
@@ -31020,6 +31824,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "你停止 Althaeion 後它已關閉。開啟它即可重新開啟。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion closed after you stopped it. Open it to turn it on again."
           }
         }
       }
@@ -31081,6 +31891,12 @@
             "state": "translated",
             "value": "Althaeion 先不登入直接連接，伺服器要求時再請你登入。適合部分工具對所有人開放的伺服器。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion connects without signing in and asks you to sign in when the server wants it. For servers with some tools open to everyone."
+          }
         }
       }
     },
@@ -31096,6 +31912,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Althaeion 未能確認解鎖。請手動解鎖 iPhone，並檢查已存的密碼。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion could not confirm the unlock. Unlock your iPhone manually and check your saved passcode."
           }
         }
       }
@@ -31158,6 +31980,12 @@
             "state": "translated",
             "value": "Althaeion 無法載入開發者工具。請將這台 iPhone 連接到電腦，在 Althaeion Setup 中重新準備，然後重新開啟 Althaeion 並開啟「允許 Althaeion 操作」。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion could not load the developer tools. Connect this iPhone to a computer and prepare it again in Althaeion Setup, then reopen Althaeion and turn on Let Althaeion Act."
+          }
         }
       }
     },
@@ -31173,6 +32001,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Althaeion 無法載入開發者工具。請將這台 iPhone 連接到電腦，在 Althaeion Setup 中重新準備，然後重新開啟 Althaeion。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion could not load the developer tools. Connect this iPhone to a computer and prepare it again in Althaeion Setup, then reopen Althaeion."
           }
         }
       }
@@ -31190,6 +32024,12 @@
             "state": "translated",
             "value": "Althaeion 未能進入自動操作狀態（%@），本機連線也拒絕了連線。在配置中檢查本機連線，然後再試。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion could not open its own automation session (%@), and the loopback refused the connection. Check the loopback in Setup, then try again."
+          }
         }
       }
     },
@@ -31205,6 +32045,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Althaeion 未能進入自動操作狀態（%@）。連上 Wi-Fi 後再試。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion could not open its own automation session (%@). Connect to Wi-Fi and try again."
           }
         }
       }
@@ -31244,6 +32090,12 @@
             "state": "translated",
             "value": "無法連線 %@。%@"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion could not reach %@. %@"
+          }
         }
       }
     },
@@ -31259,6 +32111,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "無法連線 %@。%lld"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion could not reach %@. %lld"
           }
         }
       }
@@ -31276,6 +32134,12 @@
             "state": "translated",
             "value": "無法連線 %@。%@"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion could not reach %@: %@"
+          }
         }
       }
     },
@@ -31291,6 +32155,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "無法連線 %lld。%@"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion could not reach %lld. %@"
           }
         }
       }
@@ -31308,6 +32178,12 @@
             "state": "translated",
             "value": "無法連線 %lld。%lld"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion could not reach %lld. %lld"
+          }
         }
       }
     },
@@ -31323,6 +32199,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Althaeion 無法連線語音服務。請檢查網路後再試。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion could not reach the voice service. Check the network, then try again."
           }
         }
       }
@@ -31340,6 +32222,12 @@
             "state": "translated",
             "value": "Althaeion 無法判斷是否需要分割顯示。請重新傳送任務。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion couldn't determine whether to use Split View. Try sending the task again."
+          }
         }
       }
     },
@@ -31355,6 +32243,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Althaeion 無法檢查更新。請檢查網路連線後再試一次。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion couldn’t check for updates. Check your internet connection and try again."
           }
         }
       }
@@ -31372,6 +32266,12 @@
             "state": "translated",
             "value": "Althaeion 無法連接登入伺服器。請檢查網路連線後再試一次，或在「高階」中更換伺服器。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion couldn’t connect to the sign-in server. Check your internet connection and try again, or change the server in Advanced."
+          }
         }
       }
     },
@@ -31387,6 +32287,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Althaeion 未能刪除已存的密碼。請重試以關閉自動解鎖。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion couldn’t delete the saved passcode. Try again to turn off Automatic Unlock."
           }
         }
       }
@@ -31404,6 +32310,12 @@
             "state": "translated",
             "value": "Althaeion 無法下載更新。請檢查網路連線後再試一次。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion couldn’t download the update. Check your internet connection and try again."
+          }
         }
       }
     },
@@ -31419,6 +32331,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Althaeion 無法建立安全連線。請使用伺服器憑證上的主機名稱，並確認 iOS 信任該憑證。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion couldn’t establish a secure connection. Use the hostname on the server’s certificate and check that iOS trusts it."
           }
         }
       }
@@ -31502,6 +32420,12 @@
             "state": "translated",
             "value": "Althaeion 沒有預設遠端連線服務。請用 Althaeion 倉庫中的 deploy/cf-relay/deploy.sh 把遠端連線服務部署到你自己的 Cloudflare 賬戶，再輸入它輸出的地址。截圖和輕點只經過這個遠端連線服務。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion has no default relay. Deploy your own to your Cloudflare account with deploy/cf-relay/deploy.sh from the Althaeion repository, then enter the address it prints. Screenshots and taps pass only through that relay."
+          }
         }
       }
     },
@@ -31517,6 +32441,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "瀏覽中"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion is browsing"
           }
         }
       }
@@ -31556,6 +32486,12 @@
             "state": "translated",
             "value": "Althaeion 已關閉。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion is off."
+          }
         }
       }
     },
@@ -31571,6 +32507,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Althaeion 已關閉。先在 Althaeion 中傳送一項任務，再連接智慧體。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion is off. Send a task in Althaeion before connecting an agent."
           }
         }
       }
@@ -31654,6 +32596,12 @@
             "state": "translated",
             "value": "Althaeion 已開啟"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion is on"
+          }
         }
       }
     },
@@ -31669,6 +32617,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Althaeion 是開源專案，仰賴社群的力量。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion is open source and relies on its community."
           }
         }
       }
@@ -31708,6 +32662,12 @@
             "state": "translated",
             "value": "Althaeion 已暫停，收到新任務或智慧體請求後自動繼續。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion is paused. It resumes automatically upon a new task or agent request."
+          }
         }
       }
     },
@@ -31723,6 +32683,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Althaeion 正在準備開發者磁碟映像。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion is preparing the developer disk image."
           }
         }
       }
@@ -31762,6 +32728,12 @@
             "state": "translated",
             "value": "Althaeion 正在關閉"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion is shutting down"
+          }
         }
       }
     },
@@ -31777,6 +32749,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Althaeion 仍在處理上一個任務。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion is still on the last task."
           }
         }
       }
@@ -31816,6 +32794,12 @@
             "state": "translated",
             "value": "Althaeion 正在開啟。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion is turning on."
+          }
         }
       }
     },
@@ -31831,6 +32815,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Althaeion 正在輸入"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion is typing"
           }
         }
       }
@@ -31916,6 +32906,12 @@
             "state": "translated",
             "value": "Althaeion 在所有 App 裡都會記得它。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion keeps it in mind in every app."
+          }
         }
       }
     },
@@ -31931,6 +32927,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Althaeion 在此 iPhone 上保留最近 %@ 條記錄。記錄無法手動刪除。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion keeps its latest %@ entries on this iPhone. Entries can’t be deleted by hand."
           }
         }
       }
@@ -31948,6 +32950,12 @@
             "state": "translated",
             "value": "Althaeion 在此 iPhone 上保留最近 %lld 條記錄。記錄無法手動刪除。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion keeps its latest %lld entries on this iPhone. Entries can’t be deleted by hand."
+          }
         }
       }
     },
@@ -31963,6 +32971,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Althaeion 透過靜音音訊保持執行。「始終允許」會讓它更穩定，且 iOS 不會為此顯示定位指示器。Althaeion 從不記錄你的位置。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion keeps itself running with silent audio. Always Allow makes that sturdier, and iOS shows no location indicator for it. Althaeion never records your location."
           }
         }
       }
@@ -31980,6 +32994,12 @@
             "state": "translated",
             "value": "Althaeion 只儲存這些 App 顯示的內容。其他 App 一律略過。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion keeps only what these apps show. Every other app is left out."
+          }
         }
       }
     },
@@ -31995,6 +33015,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "金鑰已儲存。%@ 對話功能將在後續更新中推出，目前請選擇 Anthropic 或 OpenAI。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion keeps the key now. Chatting with %@ comes in an update. Until then, choose Anthropic or OpenAI."
           }
         }
       }
@@ -32012,6 +33038,12 @@
             "state": "translated",
             "value": "金鑰已儲存。%lld 對話功能將在後續更新中推出，目前請選擇 Anthropic 或 OpenAI。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion keeps the key now. Chatting with %lld comes in an update. Until then, choose Anthropic or OpenAI."
+          }
         }
       }
     },
@@ -32027,6 +33059,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "金鑰已儲存。%@ 對話功能將在後續更新中推出，目前請選擇 Anthropic 或 OpenAI。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion keeps the key now; chatting with %@ comes in an update. Until then, choose Anthropic or OpenAI."
           }
         }
       }
@@ -32044,6 +33082,12 @@
             "state": "translated",
             "value": "Althaeion 將密碼儲存在此 iPhone 的鑰匙串中，以便每週為自己重新簽名。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion keeps the password in this iPhone’s Keychain to sign itself again every week."
+          }
         }
       }
     },
@@ -32060,6 +33104,12 @@
             "state": "translated",
             "value": "Althaeion 會儲存此金鑰。與 %@ 聊天的功能將在後續更新中提供。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion keeps this key. Chatting with %@ comes in an update."
+          }
         }
       }
     },
@@ -32075,6 +33125,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Althaeion 會儲存此金鑰。與 %lld 聊天的功能將在後續更新中提供。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion keeps this key. Chatting with %lld comes in an update."
           }
         }
       }
@@ -32115,6 +33171,12 @@
             "state": "translated",
             "value": "Althaeion 會了解你在什麼時間用哪些 App，並按時段推薦主頁建議。關於你的每個回答都由這部 iPhone 上的模型檢查，涉及隱私時會先問你。螢幕文字只留在這部 iPhone 上。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion learns which apps you use and when, and suggests pills for the time of day. A model on this iPhone checks every answer about you and asks you first when it's private. Screen text stays on this iPhone."
+          }
         }
       }
     },
@@ -32130,6 +33192,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Althaeion 會了解你在什麼時間用哪些 App。興趣和建議由你的聊天模型根據摘要和螢幕標題生成。關於你的每個回答仍由這部 iPhone 上的模型檢查，涉及隱私時會先問你。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion learns which apps you use and when. Your chat model writes interests and pill ideas from your summaries and screen titles. A model on this iPhone still checks every answer about you and asks you first when it's private."
           }
         }
       }
@@ -32169,6 +33237,12 @@
             "state": "translated",
             "value": "Althaeion 日誌"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion log"
+          }
         }
       }
     },
@@ -32184,6 +33258,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Althaeion 與這部 iPhone 的連線已中斷。打開 Althaeion 以重新開啟螢幕歷史。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion lost its connection to this iPhone. Open Althaeion to turn Screen History back on."
           }
         }
       }
@@ -32223,6 +33303,12 @@
             "state": "translated",
             "value": "Althaeion 需要連線 AI 帳號才能運作，在下方新增任一個即可。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion needs an AI account to think. Add one provider below. One is enough."
+          }
         }
       }
     },
@@ -32238,6 +33324,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Althaeion 需要一個 AI 帳號來思考。在下面選一種方式，一種就夠了。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion needs an AI account to think. Pick one way below. One is enough."
           }
         }
       }
@@ -32298,6 +33390,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Althaeion 需要一個助手 App 來連接這台 iPhone。選一個，按步驟做，等它變綠。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion needs one helper app to reach this iPhone. Pick one, do its steps, and watch it turn green."
           }
         }
       }
@@ -32383,6 +33481,12 @@
             "state": "translated",
             "value": "Althaeion 絕不儲存這些 App 顯示的內容。讀取到其中任何一個時，會在儲存前捨棄。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion never keeps what these apps show. A read of one is dropped before anything is stored."
+          }
         }
       }
     },
@@ -32398,6 +33502,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Althaeion 從不記錄你的位置。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion never records your location."
           }
         }
       }
@@ -32438,6 +33548,12 @@
             "state": "translated",
             "value": "Althaeion 將從所選更新通道取得更新。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion receives updates from the selected release channel."
+          }
         }
       }
     },
@@ -32454,6 +33570,12 @@
             "state": "translated",
             "value": "連接時 Althaeion 會在伺服器的登入服務中自動註冊。適用於大多數伺服器。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion registers itself with the server’s sign-in as you connect. Works with most servers."
+          }
         }
       }
     },
@@ -32469,6 +33591,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Althaeion 會在簽名到期前自行續期。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion renews itself before its signing ends."
           }
         }
       }
@@ -32508,6 +33636,12 @@
             "state": "translated",
             "value": "Althaeion 會把螢幕文字儲存在這部 iPhone 上，密碼欄和排除的 App 除外。iPhone 鎖定時暫停記錄。Althaeion 或代理程式查詢螢幕記錄時，相關文字會傳送給你的 AI 服務供應商或該代理程式。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion saves screen text on this iPhone, except password fields and apps you exclude. It pauses while the iPhone is locked. When Althaeion or an agent searches your history, the matching text goes to your AI provider or that agent."
+          }
         }
       }
     },
@@ -32523,6 +33657,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Althaeion 透過螢幕共享會話傳送觸控和按鍵，而會話開啟期間 iOS 會關閉所有 App 的相機，因此 Althaeion 只在操作時開啟會話，並在最後一次操作 5 秒後關閉。開啟此項（預設）後，Althaeion 完全不開啟會話，相機不受任何影響。如果輕點和鍵入失效，請關閉此項。下次開啟 Althaeion 時生效。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion sends touches and keys over a screen-sharing session, and iOS turns the camera off in every app while one is open, so Althaeion opens it only for an action and closes it 5 seconds after the last one. With this on (the default), Althaeion opens no session at all, so the camera is never affected. If taps and typing stop working, turn it off. Takes effect the next time Althaeion turns on."
           }
         }
       }
@@ -32562,6 +33702,12 @@
             "state": "translated",
             "value": "Althaeion 會在鎖定螢幕上顯示步驟、配對碼和操作確認。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion shows steps, pairing codes and approvals on the Lock Screen."
+          }
         }
       }
     },
@@ -32578,6 +33724,12 @@
             "state": "translated",
             "value": "Althaeion 會在鎖定螢幕上顯示操作步驟、配對碼和操作確認。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion shows steps, pairing codes, and approvals on the Lock Screen."
+          }
         }
       }
     },
@@ -32593,6 +33745,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "安裝簽名到期時 Althaeion 會重新登入，屆時會向你詢問密碼。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion signs in again when its signing is due, and asks you for the password then."
           }
         }
       }
@@ -32742,6 +33900,12 @@
             "state": "translated",
             "value": "Althaeion 將密碼儲存在這部 iPhone 上，用於在你發起任務時解鎖。關閉後會刪除密碼。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion stores your passcode on this iPhone to unlock it for tasks you start in Althaeion. Turning this off deletes the passcode."
+          }
         }
       }
     },
@@ -32780,6 +33944,12 @@
             "state": "translated",
             "value": "Althaeion 透過自己的鍵盤輸入，絕不使用剪貼簿。鍵盤無法使用時，普通文字用按鍵輸入，其他文字不會輸入。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion types through its own keyboard and never touches the clipboard. When the keyboard can’t be used, plain text is typed with key presses, and other text is not entered."
+          }
         }
       }
     },
@@ -32795,6 +33965,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Althaeion 透過自己的鍵盤面板以常人的速度輸入。面板沒有按鍵。Althaeion 輸入時顯示，輕點「手動接管」即可停止。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion types through its own keyboard panel, at a person’s pace. The panel has no keys. It shows while Althaeion types, and Take Over stops it."
           }
         }
       }
@@ -32812,6 +33988,12 @@
             "state": "translated",
             "value": "Althaeion 用按鍵輸入，按鍵無法輸入的內容（如中文和表情符號）透過貼上輸入，之後會恢復你的剪貼簿。不使用 Althaeion 鍵盤。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion types with key presses and pastes what the keys can’t type, such as Chinese and emoji. Your clipboard is put back afterwards. The Althaeion keyboard is not used."
+          }
         }
       }
     },
@@ -32827,6 +34009,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Althaeion 透過 Apple 的開發者工具操作此 iPhone，以上各項需保持開啟。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion uses Apple’s developer tools on this iPhone. Keep all of these on."
           }
         }
       }
@@ -32845,6 +34033,12 @@
             "state": "translated",
             "value": "Althaeion 使用第一個位址，無法連線時依序嘗試其他位址。「自動」會先嘗試 Responses API，位址不支援時改用 Chat Completions。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion uses the first address and tries the others in order when it can’t be reached. Automatic tries the Responses API first and uses chat completions where an address has none."
+          }
         }
       }
     },
@@ -32861,6 +34055,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Althaeion 使用第一個位址。無法連線時，Althaeion 會依序嘗試使用相同 API 的其他位址。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion uses the first address. When it can’t be reached, Althaeion tries the next ones that speak the same API, in order."
           }
         }
       }
@@ -32879,6 +34079,12 @@
             "state": "translated",
             "value": "Althaeion 使用第一個位址。無法連線時，Althaeion 會依序嘗試使用相同 API 的下一個位址。自動推理會為 Althaeion 認得的推理模型開啟。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion uses the first address. When it can’t be reached, Althaeion tries the next ones that speak the same API, in order. Automatic reasoning is on for models Althaeion knows as reasoning models."
+          }
         }
       }
     },
@@ -32894,6 +34100,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Althaeion 使用同一次 ChatGPT 登入進行文字聊天和即時語音。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion uses this ChatGPT sign-in for both text chat and live voice."
           }
         }
       }
@@ -32934,6 +34146,12 @@
             "state": "translated",
             "value": "只有訊息用 @ 提及時，Althaeion 才會使用這個帳號。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion uses this account only when a message mentions it with @."
+          }
         }
       }
     },
@@ -32949,6 +34167,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Althaeion 透過 OpenAI 的「使用 ChatGPT 登入」使用你的 ChatGPT Plus 或 Pro 套餐。登入資訊儲存在此 iPhone 的鑰匙串中。也可以用 OpenAI API 金鑰作為備用，請在 OpenAI 下新增。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion uses your ChatGPT Plus or Pro plan through OpenAI’s Sign in with ChatGPT. The sign-in stays in this iPhone’s Keychain. An OpenAI API key works too, as a backup. Add it under OpenAI."
           }
         }
       }
@@ -32989,6 +34213,12 @@
             "state": "translated",
             "value": "Althaeion 與 Codex 一樣，共享你的 ChatGPT 訂閱額度。登入資訊僅儲存在此 iPhone 的鑰匙串中。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion uses your ChatGPT plan, the way Codex does. The sign-in stays in this iPhone’s Keychain."
+          }
         }
       }
     },
@@ -33005,6 +34235,12 @@
             "state": "translated",
             "value": "交回給 Althaeion 後繼續執行任務。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion waits until you hand it back."
+          }
         }
       }
     },
@@ -33020,6 +34256,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Althaeion 由免費 Apple 帳號簽名。登入後，Althaeion 就能在無法打開之前自行續期。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion was signed with a free Apple Account. Sign in so Althaeion can renew itself before it stops opening."
           }
         }
       }
@@ -33060,6 +34302,12 @@
             "state": "translated",
             "value": "Althaeion 將開啟「設定」。前往「**隱私權與安全性 › 開發者模式**」並點一下「**與 Althaeion 配對**」。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion will open Settings. Go to **Privacy & Security › Developer Mode** and tap **Pair with Althaeion**."
+          }
         }
       }
     },
@@ -33077,6 +34325,12 @@
             "state": "translated",
             "value": "鎖定後，Althaeion 不會修改或忘記它。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion won’t change or forget it while it is locked."
+          }
         }
       }
     },
@@ -33093,6 +34347,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "鎖定後，Althaeion 不會修改這一頁。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion won’t change this page while it is locked."
           }
         }
       }
@@ -33132,6 +34392,12 @@
             "state": "translated",
             "value": "Althaeion 詳情"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion, details"
+          }
         }
       }
     },
@@ -33170,6 +34436,12 @@
             "state": "translated",
             "value": "瀏覽器"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion’s Browser"
+          }
         }
       }
     },
@@ -33186,6 +34458,12 @@
             "state": "translated",
             "value": "Althaeion 續期已就緒。請在 %@ 前前往「設定」>「安裝簽名與更新」並點一下「安裝」。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion’s renewal is ready. Go to Settings > Signing & Updates and tap Install before %@."
+          }
         }
       }
     },
@@ -33201,6 +34479,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Althaeion 的安裝簽名快到期了"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Althaeion’s signing ends soon"
           }
         }
       }
@@ -34242,6 +35526,12 @@
             "state": "translated",
             "value": "重新連線 Clash，再到 Althaeion 重試本機連線。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reconnect Clash and retry Local Connection in Althaeion."
+          }
         }
       }
     },
@@ -35063,6 +36353,12 @@
             "state": "translated",
             "value": "回覆 Althaeion"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reply to Althaeion"
+          }
         }
       }
     },
@@ -35078,6 +36374,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "正在回覆 Althaeion"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Replying to Althaeion"
           }
         }
       }
@@ -35298,6 +36600,12 @@
             "state": "translated",
             "value": "重啟手機，然後重新開啟 Althaeion。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restart the phone, then open Althaeion again."
+          }
         }
       }
     },
@@ -35345,6 +36653,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "返回 Althaeion"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Return to Althaeion"
           }
         }
       }
@@ -35579,6 +36893,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "執行 Althaeion Loopback 捷徑，或重新連線 VPN，然後再試一次。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Run the Althaeion Loopback shortcut or reconnect your VPN, then try again."
           }
         }
       }
@@ -36041,6 +37361,12 @@
             "state": "translated",
             "value": "Althaeion 完成後儲存"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saved by Althaeion after a task"
+          }
         }
       }
     },
@@ -36079,6 +37405,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "儲存後自動鎖定，Althaeion 不會再修改這條記憶。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saving locks it: Althaeion won’t change this memory again."
           }
         }
       }
@@ -36380,6 +37712,12 @@
             "state": "translated",
             "value": "螢幕記錄由一個只屬於 Althaeion 的 4 到 8 位 PIN 鎖定。iPhone 的密碼無法打開它。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Screen History is locked with a PIN of 4 to 8 digits that belongs to Althaeion alone. The iPhone's passcode does not open it."
+          }
         }
       }
     },
@@ -36494,6 +37832,12 @@
             "state": "translated",
             "value": "螢幕歷史透過回環連線讀取這台 iPhone，但它現在是關閉的。打開它，Althaeion 才能繼續讀取。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Screen History reads this iPhone through the loopback, and it is off. Turn it on so Althaeion can keep reading."
+          }
         }
       }
     },
@@ -36510,6 +37854,12 @@
             "state": "translated",
             "value": "螢幕歷史透過回環連線讀取這台 iPhone，而在行動網路下 iOS 不允許啟動它。連接 Wi-Fi 後 Althaeion 會重新打開它。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Screen History reads this iPhone through the loopback, and on cellular iOS does not let it start. Connect to Wi-Fi and Althaeion turns it on again."
+          }
         }
       }
     },
@@ -36525,6 +37875,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "螢幕記錄將文字保存在這台 iPhone 上，不記錄已排除的應用程式和密碼欄。當 Althaeion 或已連線的代理程式查詢螢幕記錄時，相關文字可能會傳送給所選 AI 服務提供者或已連線的代理程式。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Screen History stores text on this iPhone and leaves out excluded apps and password fields. When Althaeion or a connected agent queries history, relevant text may be sent to the selected AI provider or connected agent."
           }
         }
       }
@@ -36765,6 +38121,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "搜尋或問 Althaeion"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Search or ask Althaeion"
           }
         }
       }
@@ -37083,6 +38445,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "將配對檔案傳送到這裡。輕點下方的**掃描配對碼**（或用「相機」掃描 Althaeion Setup 的二維碼），透過隔空投送將檔案傳送到此 iPhone 並用 Althaeion 開啟，或輕點下方的**匯入配對檔案**。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Send the pairing file here. Tap **Scan Pairing Code** below (or scan Althaeion Setup's code with the Camera), AirDrop the file to this iPhone and open it with Althaeion, or tap **Import Pairing File** below."
           }
         }
       }
@@ -37718,6 +39086,12 @@
             "state": "translated",
             "value": "設定 Althaeion"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Set Up Althaeion"
+          }
         }
       }
     },
@@ -37883,6 +39257,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "請先設定 Althaeion 的模型（用 OpenAI 金鑰對話最快），或輸入 Mac 上的語音橋接地址。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Set up Althaeion's model first (an OpenAI key talks fastest), or enter a voice bridge address from your Mac."
           }
         }
       }
@@ -38728,6 +40108,12 @@
             "state": "translated",
             "value": "登入後 Althaeion 才能持續打開"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sign in so Althaeion keeps opening"
+          }
         }
       }
     },
@@ -38896,6 +40282,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "登入 Apple 帳號後，Althaeion 可自動下載更新。請在下方「Apple 帳號」中登入，或使用 Mac 上的 Althaeion Setup 更新。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sign in to your Apple Account so Althaeion can download updates automatically, or update Althaeion using Althaeion Setup on your Mac."
           }
         }
       }
@@ -39126,6 +40518,12 @@
             "state": "translated",
             "value": "正在為 %@ 簽名 Althaeion"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Signing Althaeion for %@"
+          }
         }
       }
     },
@@ -39141,6 +40539,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "正在為 %lld 簽名 Althaeion"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Signing Althaeion for %lld"
           }
         }
       }
@@ -39173,6 +40577,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "在 Althaeion 中登入 Apple 帳號時，需要透過登入伺服器驗證此 iPhone。該伺服器不會取得你的 Apple 帳號和密碼。僅在持續無法登入時才需變更。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Signing in to your Apple Account in Althaeion requires a sign-in server to verify this iPhone. The server never sees your Apple Account or password. Change this only if signing in continues to fail."
           }
         }
       }
@@ -39519,6 +40929,12 @@
             "state": "translated",
             "value": "即時語音對話，Althaeion 回答並操作"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Speak live; Althaeion answers and acts"
+          }
         }
       }
     },
@@ -39730,6 +41146,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "在 GitHub 上為 Althaeion 加星標"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Star Althaeion on GitHub"
           }
         }
       }
@@ -40354,6 +41776,12 @@
             "state": "translated",
             "value": "停止 Althaeion"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stop Althaeion"
+          }
         }
       }
     },
@@ -40369,6 +41797,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "變更本機連線前，請先關閉 Althaeion 並完成配對。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stop Althaeion and finish pairing before changing the local connection."
           }
         }
       }
@@ -40743,6 +42177,12 @@
             "state": "translated",
             "value": "嚴格。在 Althaeion 自己的聊天中，只有你明確要求過該操作時，聊天模型才會批准。其餘的會詢問你。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Strict. Your chat model approves a step in Althaeion’s own chat only when you asked for that exact action. You are asked about the rest."
+          }
         }
       }
     },
@@ -40998,6 +42438,12 @@
             "state": "translated",
             "value": "下次啟動 Althaeion 時生效。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Takes effect when Althaeion starts again."
+          }
         }
       }
     },
@@ -41096,6 +42542,12 @@
             "state": "translated",
             "value": "與 Althaeion 語音對話"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Talk to Althaeion"
+          }
         }
       }
     },
@@ -41111,6 +42563,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "和 Althaeion 對話"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Talk with Althaeion"
           }
         }
       }
@@ -41128,6 +42586,12 @@
             "state": "translated",
             "value": "和 Althaeion 對話需要 OpenAI API 金鑰，請在設定裡新增。聽寫不需要金鑰。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Talk with Althaeion needs an OpenAI API key. Add one in Settings. Dictate works without it."
+          }
         }
       }
     },
@@ -41144,6 +42608,12 @@
             "state": "translated",
             "value": "移除後，和 Althaeion 對話需要 OpenAI API 金鑰，或者重新輸入這個地址。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Talk with Althaeion then needs an OpenAI API key, or the address entered again."
+          }
         }
       }
     },
@@ -41159,6 +42629,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "和 Althaeion 對話用的是 OpenAI 帳戶的實時語音，請在設定裡開啟。聽寫不需要它。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Talk with Althaeion uses Live Voice on your OpenAI account. Turn it on in Settings. Dictate works without it."
           }
         }
       }
@@ -41214,6 +42690,12 @@
             "state": "translated",
             "value": "在列表中輕點 **Althaeion**，開啟**允許完全訪問**。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tap **Althaeion** in that list and turn on **Allow Full Access**."
+          }
         }
       }
     },
@@ -41245,6 +42727,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "在即時動態、通知或 Althaeion 中點按「允許」或「不允許」。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tap Allow or Don’t Allow in the Live Activity, a notification, or Althaeion."
           }
         }
       }
@@ -41468,6 +42956,12 @@
             "state": "translated",
             "value": "點一下 Althaeion"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tap Althaeion"
+          }
         }
       }
     },
@@ -41614,6 +43108,12 @@
             "state": "translated",
             "value": "輕點鍵盤下方的地球鍵，切到 Althaeion 一次。看到 Althaeion 的面板出現就行，不用打字。如果面板提示需要完全訪問，就回設定裡開啟。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tap the globe key below the keyboard and switch to Althaeion once. Althaeion only needs to see its panel appear, no typing. If the panel asks for Full Access, turn it on in Settings."
+          }
         }
       }
     },
@@ -41645,6 +43145,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "輕點以開啟 Althaeion"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tap to Open Althaeion"
           }
         }
       }
@@ -41683,6 +43189,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "輕點以重新開啟 Althaeion。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tap to open Althaeion again."
           }
         }
       }
@@ -41981,6 +43493,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "在聊天裡告訴 Althaeion"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tell Althaeion in Chat"
           }
         }
       }
@@ -42335,6 +43853,12 @@
             "state": "translated",
             "value": "感謝你支援 Althaeion"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thank You for Supporting Althaeion"
+          }
         }
       }
     },
@@ -42543,6 +44067,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "活動記錄列出 Althaeion 執行的每一步和每次操作確認。讀取記錄列出螢幕記錄何時在讀取、何時停止以及何時略過了某個 App。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The Activity Log lists every step Althaeion took and every approval. The Observing Record lists when Screen History was reading, stopped or left an app out."
           }
         }
       }
@@ -42885,6 +44415,12 @@
             "state": "translated",
             "value": "操作確認逾時，已跳過此步驟"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The approval ran out, so Althaeion skipped that step"
+          }
         }
       }
     },
@@ -42988,6 +44524,12 @@
             "state": "translated",
             "value": "開發者磁碟映像未能安裝，Althaeion 會自動重新下載。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The developer disk image did not install. Althaeion downloads it again by itself."
+          }
         }
       }
     },
@@ -43003,6 +44545,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Althaeion 中的開發者磁碟映像與其他 iOS 版本對應。請打開 Althaeion 重新下載磁碟映像。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The developer disk image in Althaeion is for another iOS version. Open Althaeion and let it download the image again."
           }
         }
       }
@@ -43065,6 +44613,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "磁碟映像已下載，但這台 iPhone 的開發者工具尚不可用。請嘗試開啟「允許 Althaeion 操作」。如果仍然失敗，請連接電腦，在 Althaeion Setup 中重新準備這台 iPhone。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The disk image is downloaded, but its developer tools are not available on this iPhone. Try turning on Let Althaeion Act. If it still fails, connect to a computer and prepare this iPhone again in Althaeion Setup."
           }
         }
       }
@@ -43594,6 +45148,12 @@
             "state": "translated",
             "value": "本機連線已開啟。iOS 把配對服務換到了另一個連接埠，Althaeion 會透過區域網路找到它。請保持無線區域網開啟，並在「設定 › 隱私權與安全性 › 區域網路」中允許 Althaeion。如果仍未恢復，請重新啟動 iPhone。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The loopback is on. iOS moved its pairing service to another port, and Althaeion finds it through the local network. Keep Wi-Fi on and allow Local Network for Althaeion in Settings → Privacy & Security. If this stays, restart the iPhone."
+          }
         }
       }
     },
@@ -43729,6 +45289,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Althaeion 正在用的页面。连按两下手动接管。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The page Althaeion is using. Double-tap to take over."
           }
         }
       }
@@ -43911,6 +45477,12 @@
             "state": "translated",
             "value": "此 iPhone 已不再接受目前配對，請在「配置」中重新配對（約需 1 分鐘）。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The phone no longer accepts Althaeion’s pairing. Pair again in Setup; it takes a minute."
+          }
         }
       }
     },
@@ -44082,6 +45654,12 @@
             "state": "translated",
             "value": "手機停留在任務結束的地方。Althaeion 的回覆會以通知送達。按住通知即可回答並從那裡繼續。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The phone stays where the task ended. Althaeion’s reply comes as a notification. Touch and hold it to answer and carry on from there."
+          }
         }
       }
     },
@@ -44099,6 +45677,12 @@
             "state": "translated",
             "value": "Althaeion 記下的偏好和習慣會顯示在這裡。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The preferences and habits Althaeion notes will appear here."
+          }
         }
       }
     },
@@ -44114,6 +45698,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "主下載伺服器暫時無法使用，Althaeion 正在使用備用伺服器下載此次更新。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The primary download server is unavailable. Althaeion is using a backup server for this update."
           }
         }
       }
@@ -44200,6 +45790,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "當 Althaeion 開啟或在背景執行時，遠端連線服務會將請求轉發至此 iPhone。伺服器不儲存任何資料。裝置離線時，客戶端會收到明確的錯誤提示。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The relay forwards requests to this iPhone while Althaeion is open or in the background. It stores nothing. When offline, clients receive an error."
           }
         }
       }
@@ -44893,6 +46489,12 @@
             "state": "translated",
             "value": "更新即將完成。Althaeion 將關閉以完成更新。之後請重新開啟 Althaeion。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The update is almost in. Althaeion will close to finish it. Open Althaeion again afterwards."
+          }
         }
       }
     },
@@ -45284,6 +46886,12 @@
             "state": "translated",
             "value": "恢復 iPhone、還原「位置與隱私」或 iPhone 忘記 Althaeion 後會出現這種情況。重新配對即可，舊金鑰會被替換。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This happens after a restore, a reset of Location & Privacy, or when the phone forgot Althaeion. Pair again and the old key is replaced."
+          }
         }
       }
     },
@@ -45299,6 +46907,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "恢復 iPhone、還原「位置與隱私」或 iPhone 忘記 Althaeion 後會出現這種情況。請在電腦上的 Althaeion Setup 中重新配對，並將新檔案傳送到這裡。舊金鑰會被替換。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This happens after a restore, a reset of Location & Privacy, or when the phone forgot Althaeion. Pair again from Althaeion Setup on your computer and send the new file here. The old key is replaced."
           }
         }
       }
@@ -45338,6 +46952,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "回復 iPhone、重置「位置與隱私權」或 iPhone 忘記 Althaeion 後會出現這種情況。重新配對即可，舊金鑰會被取代。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This happens after a restore, a reset of Location & Privacy, or when the phone forgot Althaeion. Pair again; the old key is replaced."
           }
         }
       }
@@ -45531,6 +47151,12 @@
             "state": "translated",
             "value": "此 iPhone 已可供 Althaeion 使用"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This iPhone is ready for Althaeion"
+          }
         }
       }
     },
@@ -45547,6 +47173,12 @@
             "state": "translated",
             "value": "這是 iPhone 重新啟動後 Althaeion 首次啟動自動化，因此 iOS 會在下一個螢幕要求輸入鎖屏密碼。該螢幕屬於 iOS。Althaeion 無法看到或讀取你輸入的內容，並且在下次重新啟動前只會詢問一次。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This is the first time Althaeion starts automation since your iPhone restarted, so iOS will ask for your passcode on the next screen. That screen belongs to iOS: Althaeion can’t see or read what you enter, and it asks only once until the next restart."
+          }
         }
       }
     },
@@ -45562,6 +47194,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "這是 iPhone 重新啟動後 Althaeion 首次啟動自動化，因此 iOS 會要求輸入鎖屏密碼，可能要等 Althaeion 第一次操作手機時才會要求。該螢幕屬於 iOS。Althaeion 無法看到或讀取你輸入的內容，並且在下次重新啟動前只會詢問一次。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This is the first time Althaeion starts automation since your iPhone restarted, so iOS will ask for your passcode. It may ask only when Althaeion first operates the phone. That screen belongs to iOS. Althaeion can’t see or read what you enter, and it asks only once until the next restart."
           }
         }
       }
@@ -45780,6 +47418,12 @@
             "state": "translated",
             "value": "此伺服器使用用戶端 ID 文件，Althaeion 暫未發佈。請使用你自己的用戶端。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This server takes a client ID document, which Althaeion does not publish yet. Use your own client."
+          }
         }
       }
     },
@@ -45867,6 +47511,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "勾選的模型會出現在模型頁面的聊天和 Althaeion 卡片中。不長時間思考的快速模型在手機上回答最快。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ticked models are offered under Chat on the Models page and on Althaeion’s card. Fast models without long thinking answer quickest on the phone."
           }
         }
       }
@@ -46727,6 +48377,12 @@
             "state": "translated",
             "value": "開啟 **Althaeion**，然後開啟**允許完全訪問**。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turn on **Althaeion**, then **Allow Full Access**."
+          }
         }
       }
     },
@@ -46999,6 +48655,12 @@
             "state": "translated",
             "value": "開啟 Althaeion Device Loopback 模組。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turn on the Althaeion Device Loopback module."
+          }
         }
       }
     },
@@ -47115,6 +48777,12 @@
             "state": "translated",
             "value": "關閉 Althaeion"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turns Althaeion off"
+          }
         }
       }
     },
@@ -47130,6 +48798,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "開啟 Althaeion"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turns Althaeion on"
           }
         }
       }
@@ -47277,6 +48951,12 @@
             "state": "translated",
             "value": "在「設定」的「與 Althaeion 配對」頁面輸入"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Type it on the Pair with Althaeion screen in Settings"
+          }
         }
       }
     },
@@ -47292,6 +48972,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "請在「設定」的「與 Althaeion 配對」螢幕上輸入。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Type it on the Pair with Althaeion screen in Settings."
           }
         }
       }
@@ -47836,6 +49522,12 @@
             "state": "translated",
             "value": "取消 Althaeion 的語音靜音"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unmute Althaeion’s Voice"
+          }
         }
       }
     },
@@ -48245,6 +49937,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "正在更新 Althaeion"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Updating Althaeion"
           }
         }
       }
@@ -49311,6 +51009,12 @@
             "state": "translated",
             "value": "正在等待「設定」。請在「設定」中點一下「與 Althaeion 配對」。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Waiting for Settings. Tap Pair with Althaeion there."
+          }
         }
       }
     },
@@ -49734,6 +51438,12 @@
             "state": "translated",
             "value": "讓 Althaeion 做什麼"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What Althaeion should do"
+          }
         }
       }
     },
@@ -49798,6 +51508,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "需要 Althaeion 做什麼？"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What should Althaeion do?"
           }
         }
       }
@@ -49962,6 +51678,12 @@
             "state": "translated",
             "value": "位址無法連線時，Althaeion 會依序嘗試這些位址。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "When the address can’t be reached, Althaeion tries these in order."
+          }
         }
       }
     },
@@ -50032,6 +51754,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "開啟後，只要 iOS 允許 Althaeion 執行，Althaeion 就會記錄螢幕文字。iPhone 鎖定或 iOS 暫停 Althaeion 時會暫停記錄，Althaeion 恢復執行後會繼續。文字儲存在這部 iPhone 上。排除的 App 和密碼欄不會被記錄。Althaeion 或已連線的代理程式查詢螢幕記錄時，相關文字可能會傳送給所選的 AI 服務供應商或已連線的代理程式。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "While on, Althaeion records screen text whenever iOS lets it run. It pauses when the iPhone locks or iOS suspends Althaeion, and resumes when Althaeion can run again. Text is stored on this iPhone, excluding apps you leave out and password fields. When Althaeion or a connected agent queries history, relevant text may be sent to the selected AI provider or connected agent."
           }
         }
       }
@@ -50186,6 +51914,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "使用免費 Apple ID 自簽名的 App 會在 7 天后過期，且最多同時安裝 3 個（Althaeion 和 Althaeion Runner 佔 2 個）。用免費 Apple ID 簽名時，請安裝外部代理通道版，並使用 LocalDevVPN 或相容的 VPN App。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "With a free Apple ID, self-signed apps expire after 7 days and are limited to 3 at a time. Althaeion and Althaeion Runner use 2. For free Apple ID signing, install the external-connection build and use LocalDevVPN or a compatible VPN app."
           }
         }
       }
@@ -50681,6 +52415,12 @@
             "state": "translated",
             "value": "使用免費 Apple 帳號即可。安裝簽名每次有效期限為 7 天，Althaeion 會在到期前自動準備續期。你的 Apple 帳號和密碼只會傳送給 Apple。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You can use a free Apple Account. Signing lasts 7 days, and Althaeion automatically prepares a renewal before it expires. Your Apple Account and password are sent only to Apple."
+          }
         }
       }
     },
@@ -50850,6 +52590,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "在 Althaeion 使用其任何工具之前，你需要透過伺服器自己的登入方式登入。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You sign in through the server’s own sign-in before Althaeion uses any of its tools."
           }
         }
       }
@@ -51090,6 +52836,12 @@
             "state": "translated",
             "value": "在 Althaeion 自己的聊天中，只有你明確要求過該操作時，聊天模型才會批准。其餘的會詢問你。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your chat model approves a step in Althaeion’s own chat only when you asked for that exact action. You are asked about the rest."
+          }
         }
       }
     },
@@ -51105,6 +52857,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "在 Althaeion 自己的聊天中，除非某一步明顯與你的要求無關或你已拒絕，否則聊天模型會批准。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your chat model approves a step in Althaeion’s own chat unless it clearly has nothing to do with what you asked, or you said no."
           }
         }
       }
@@ -51122,6 +52880,12 @@
             "state": "translated",
             "value": "在 Althaeion 自己的聊天中，某一步直接服務於你的要求時，聊天模型會批准。其餘的會詢問你。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your chat model approves a step in Althaeion’s own chat when it directly serves what you asked for. You are asked about the rest."
+          }
         }
       }
     },
@@ -51137,6 +52901,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "由電腦端負責推理，Althaeion 僅執行點選與輸入操作。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your computer does the thinking. Althaeion only taps and types."
           }
         }
       }
@@ -51937,6 +53707,12 @@
             "state": "translated",
             "value": "iOS 要求輸入 iPhone 鎖屏密碼以允許自動化，但未完成輸入。先關閉再開啟 Althaeion，然後輸入密碼。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iOS asked for the iPhone passcode to allow automation, but it was not entered. Turn Althaeion off and on, then enter the passcode."
+          }
         }
       }
     },
@@ -51997,6 +53773,12 @@
             "state": "translated",
             "value": "Althaeion Runner 被強制退出或 iPhone 重新啟動後，iOS 會先要求輸入鎖屏密碼，再允許 UI 自動化。只需輸入一次，Althaeion 會自動繼續。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iOS asks for the passcode before UI Automation after Althaeion Runner was force-closed or the iPhone restarted. Enter it once and Althaeion carries on by itself."
+          }
         }
       }
     },
@@ -52012,6 +53794,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Althaeion Runner 被強制關閉或 iPhone 重新啟動後，iOS 會先要求輸入鎖定畫面密碼，再允許 UI 自動化。只需輸入一次，Althaeion 會自動繼續。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iOS asks for the passcode before UI Automation after Althaeion Runner was force-closed or the iPhone restarted. Enter it once; Althaeion carries on by itself."
           }
         }
       }
@@ -52029,6 +53817,12 @@
             "state": "translated",
             "value": "Althaeion 重啟後，或距上次輸入密碼超過 8 小時，iOS 會要求輸入密碼以允許 UI 自動化。輸入一次即可，Althaeion 會自己繼續。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iOS asks for the passcode to allow UI Automation after Althaeion restarts, or 8 hours after it was last entered. Enter it once and Althaeion carries on by itself."
+          }
         }
       }
     },
@@ -52044,6 +53838,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Althaeion 重新啟動後，或距上次輸入密碼超過 8 小時，iOS 會要求輸入鎖定畫面密碼以允許 UI 自動化。輸入一次即可，Althaeion 會自動繼續。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iOS asks for the passcode to allow UI Automation after Althaeion restarts, or 8 hours after it was last entered. Enter it once; Althaeion carries on by itself."
           }
         }
       }
@@ -52076,6 +53876,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "iOS 不允許 Althaeion 檢查這一項，完成後請開啟此開關。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iOS doesn’t let Althaeion check this one, so turn the switch on once it’s done."
           }
         }
       }
@@ -52114,6 +53920,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "iOS 要求 App 宣告特定用途才能在背景持續執行。Althaeion 會以最低精度使用定位服務，並在執行期間顯示定位指示器。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iOS requires a background mode to keep apps running. Althaeion uses lowest-accuracy location and shows the location indicator while active."
           }
         }
       }

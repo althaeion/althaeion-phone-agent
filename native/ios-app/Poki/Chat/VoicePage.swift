@@ -28,7 +28,7 @@ struct VoicePage: View {
                 .padding(.bottom, 22)
             ModeLabels(page: .voice, dark: true, select: select)
         }
-        .background((face == .listening ? Color(hex: 0x123A9C) : Site.blue).ignoresSafeArea())
+        .background((face == .listening ? Color(hex: 0xD6336C) : Site.blue).ignoresSafeArea())
         .animation(.snappy, value: face)
     }
 
@@ -62,7 +62,7 @@ struct VoicePage: View {
                     }
                     if Self.sample == .working || !model.approvals.isEmpty {
                         HStack(spacing: 6) {
-                            Capsule().fill(Color(hex: 0x0A2F6B)).frame(width: 22, height: 8)
+                            Capsule().fill(Color(hex: 0x1C1C1E)).frame(width: 22, height: 8)
                             Text("Waiting for you to approve in the Dynamic Island").font(.allo(size: 13, relativeTo: .footnote)).foregroundStyle(.white.opacity(0.72))
                         }
                         .padding(.top, 18)
@@ -161,7 +161,7 @@ private struct HoldButton: View {
                     .overlay(Circle().strokeBorder(.white.opacity(0.5), lineWidth: 1.5))
                     .frame(width: listening ? 150 : 124, height: listening ? 150 : 124)
                 Circle().fill(.white)
-                    .shadow(color: Color(hex: 0x002878).opacity(0.4), radius: 15, y: 14)
+                    .shadow(color: Color(hex: 0x780028).opacity(0.4), radius: 15, y: 14)
                     .frame(width: listening ? 104 : 88, height: listening ? 104 : 88)
                 Image(systemName: "mic.fill").font(.system(size: 30, weight: .medium)).foregroundStyle(Site.blue)
             }

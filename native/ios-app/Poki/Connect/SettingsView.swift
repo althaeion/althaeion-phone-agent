@@ -96,7 +96,7 @@ struct SettingsHome: View {
                     .contextMenu { Button("Revoke Access", systemImage: "xmark.circle", role: .destructive) { model.revoke(secret) } }
                 }
                 Button(action: add) {
-                    Label { Text("Add Agent") } icon: { Image(systemName: "plus.circle.fill").foregroundStyle(.blue) }
+                    Label { Text("Add Agent") } icon: { Image(systemName: "plus.circle.fill").foregroundStyle(Tint.blue) }
                 }
                 .disabled(model.relayAddress == nil)
                 if let error = model.identity.error {

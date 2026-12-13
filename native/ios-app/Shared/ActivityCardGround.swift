@@ -31,15 +31,15 @@ struct CardSkin {
     static let haloRadius = 0.64
 
     static let light = CardSkin(
-        rows: [(0, [0x3E96FC, 0x0A70F2, 0x0A64E6, 0x2757DC]),
-               (0.52, [0x429FFA, 0x086EF0, 0x0C62E2, 0x2B56DA]),
-               (1, [0x4AB2F7, 0x0F76F4, 0x1266E6, 0x345CDE])],
-        halo: (0xE2EEFF, 0.42), rim: 0x0854CE, tint: 0x0A6CEE)
+        rows: [(0, [0xFC3E7D, 0xF20A57, 0xE60A53, 0xDC2763]),
+               (0.52, [0xFA427F, 0xF00855, 0xE20C53, 0xDA2B65]),
+               (1, [0xF74A84, 0xF40F5B, 0xE61259, 0xDE346D])],
+        halo: (0xFFE2EC, 0.42), rim: 0xCE084A, tint: 0xEE0A56)
     static let dark = CardSkin(
-        rows: [(0, [0x0B3C8A, 0x0C4FC0, 0x173FB0, 0x14286E]),
-               (0.55, [0x0E4DB0, 0x1260D8, 0x1B4BC8, 0x1C3493]),
-               (1, [0x1260D8, 0x1A6FF0, 0x2056E0, 0x2440B8])],
-        halo: (0x3C8DFF, 0.46), rim: 0x062468, tint: 0x0E4FBE)
+        rows: [(0, [0x8A0B35, 0xC00C48, 0xB0174A, 0x6E1432]),
+               (0.55, [0xB00E44, 0xD81254, 0xC81B55, 0x931C44]),
+               (1, [0xD81254, 0xF01A61, 0xE02060, 0xB82455])],
+        halo: (0xFF3C7D, 0.46), rim: 0x680627, tint: 0xBE0E49)
 
     static func skin(dark: Bool) -> CardSkin { dark ? .dark : .light }
 

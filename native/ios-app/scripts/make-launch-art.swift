@@ -33,7 +33,7 @@ enum Word {
 /// thrown up from it (the design's drop shadow: 22 % of 0x073AA2, 8 points up, 30 points of blur).
 enum Bear {
   static let width: CGFloat = 418
-  static let shadowColour: UInt32 = 0x073AA2
+  static let shadowColour: UInt32 = 0xA2073F
   static let shadowAlpha: CGFloat = 0x38 / 255
   static let shadowRise: CGFloat = 8
   static let shadowBlur: CGFloat = 30

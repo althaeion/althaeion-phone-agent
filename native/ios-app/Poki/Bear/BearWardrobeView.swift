@@ -160,7 +160,7 @@ struct BearCustomizationView: View {
         .background {
             LinearGradient(
                 stops: [.init(color: Tint.page, location: 0), .init(color: Tint.page, location: 0.56),
-                        .init(color: Color(light: 0x82AAF2, dark: 0x2E67DC), location: 1)],
+                        .init(color: Color(light: 0xF282A7, dark: 0xDC2E68), location: 1)],
                 startPoint: .top, endPoint: .bottom
             ).ignoresSafeArea()
         }

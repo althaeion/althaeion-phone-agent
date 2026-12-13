@@ -30,6 +30,12 @@
             "state" : "translated",
             "value" : "打開 Althaeion 並開始說話。"
           }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Opens Althaeion and starts talking."
+          }
         }
       }
     },
@@ -45,6 +51,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "打開 Althaeion 並開始說話。Althaeion 正在做任務時，顯示這個任務，任務繼續進行。"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Opens Althaeion and starts talking. If Althaeion is doing a task, it shows that task and leaves it running."
           }
         }
       }
@@ -62,6 +74,12 @@
             "state" : "translated",
             "value" : "Althaeion 沒能開始這個任務，原因在聊天裡。"
           }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Althaeion couldn’t start the task. The chat says why."
+          }
         }
       }
     },
@@ -77,6 +95,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Althaeion 還在忙，這個任務沒有開始。這裡是 Althaeion 正在做的事。"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Althaeion is still busy, so this task didn’t start. Here is what Althaeion is doing."
           }
         }
       }
@@ -94,6 +118,12 @@
             "state" : "translated",
             "value" : "Althaeion 正在忙，請等目前的任務結束後再試。"
           }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Althaeion is busy. Wait for the current task to finish and try again."
+          }
         }
       }
     },
@@ -109,6 +139,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "請先在 Althaeion 的設定裡選擇模型，再回到分割顯示重試。"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choose a model in Althaeion’s settings, then return to Split View and try again."
           }
         }
       }
@@ -126,6 +162,12 @@
             "state" : "translated",
             "value" : "Althaeion 已開始這個任務。開啟 Althaeion 後它才能操作手機。"
           }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Althaeion started the task. Turn Althaeion on so it can act on the phone."
+          }
         }
       }
     },
@@ -141,6 +183,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "讓 Althaeion 在這台 iPhone 上做一件事。Althaeion 是一個助理，會像你一樣使用這台 iPhone 上的 App，替你點按和輸入，做完後告訴你。"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gives Althaeion a task to do on this iPhone. Althaeion is an assistant that uses the apps on this iPhone the way you would, tapping and typing for you, and tells you when it is done."
           }
         }
       }
@@ -158,6 +206,12 @@
             "state" : "translated",
             "value" : "Althaeion 要做什麼，用你自己的話說，帶上你給出的每個細節，比如要用的 App、名字、時間和金額。"
           }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "What Althaeion should do, in your own words, with every detail you gave, such as the app to use, names, times and amounts."
+          }
         }
       }
     },
@@ -173,6 +227,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "除非你要求分割畫面，否則保持關閉。打開時，Althaeion 在並排打開的兩個 App 裡工作。"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Off unless you ask for Split View. When on, Althaeion works in the two apps open side by side."
           }
         }
       }
@@ -190,6 +250,12 @@
             "state" : "translated",
             "value" : "Althaeion 還沒準備好，請稍後再試。"
           }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Althaeion wasn’t ready. Try again in a moment."
+          }
         }
       }
     },
@@ -206,6 +272,12 @@
             "state" : "translated",
             "value" : "按住動作按鈕，不離開目前的 App 就能和 Althaeion 說話，再按住一次就結束。想打開 Althaeion 在裡面說話，選「控制項目」，再選「和 Althaeion 說話」。想輸入任務，選「捷徑」，再選「傳送任務」。控制中心和鎖定畫面也可以放「和 Althaeion 說話」。"
           }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Press and hold the Action button to talk with Althaeion without leaving the app you’re in. Press and hold it again to end the talk. To open Althaeion and talk there instead, choose Controls, then Talk to Althaeion. To type a task, choose Shortcut, then Send Task. Control Center and the Lock Screen can hold Talk to Althaeion too."
+          }
         }
       }
     },
@@ -221,6 +293,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "把 ${task} 發給 Althaeion"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Send ${task} to Althaeion"
           }
         }
       }
@@ -254,6 +332,12 @@
             "state" : "translated",
             "value" : "先開啟 Althaeion 並啟用裝置上的自動化，再以分割顯示開啟兩個 App，然後重新執行捷徑。"
           }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Turn on Althaeion with on-device automation, then open the two apps in Split View and run the shortcut again."
+          }
         }
       }
     },
@@ -286,6 +370,12 @@
             "state" : "translated",
             "value" : "給 Althaeion 發任務"
           }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Send Task to Althaeion"
+          }
         }
       }
     },
@@ -302,6 +392,12 @@
             "state" : "translated",
             "value" : "設定 › 動作按鈕 › 捷徑 › 隨時 Althaeion"
           }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Settings › Action Button › Shortcut › Althaeion Anytime"
+          }
         }
       }
     },
@@ -317,6 +413,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "和 Althaeion 說話"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Talk to Althaeion"
           }
         }
       }
@@ -350,6 +452,12 @@
             "state" : "translated",
             "value" : "要 Althaeion 做什麼？"
           }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "What should Althaeion do?"
+          }
         }
       }
     },
@@ -365,6 +473,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "隨時 Althaeion"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Althaeion Anytime"
           }
         }
       }
@@ -382,6 +496,12 @@
             "state" : "translated",
             "value" : "不離開目前的 App，直接和 Althaeion 說話。Althaeion 能看到這個 App，也能在裡面操作。再執行一次可結束對話；若語音沒連上或接通後斷線且仍有未確認錄音，再執行一次會把它轉成文字送出。"
           }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Starts talking with Althaeion without leaving the app you’re in. Althaeion can see that app and work in it. Run it again to end the talk, or to send unconfirmed opening speech as text if voice couldn’t connect or disconnected."
+          }
         }
       }
     },
@@ -397,6 +517,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Althaeion 沒能在鎖定畫面上顯示對話，所以打開 Althaeion 來說話。"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Althaeion couldn’t show the talk on the Lock Screen, so it opens to talk."
           }
         }
       }
@@ -414,6 +540,12 @@
             "state" : "translated",
             "value" : "請先完成 Althaeion 的設定。"
           }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Finish setting up Althaeion first."
+          }
         }
       }
     },
@@ -430,6 +562,12 @@
             "state" : "translated",
             "value" : "請先設定 Althaeion 的語音。"
           }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Set up Althaeion’s voice first."
+          }
         }
       }
     },
@@ -445,6 +583,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Althaeion 正在做任務，這是它在做的事。"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Althaeion is doing a task. Here it is."
           }
         }
       }
@@ -494,6 +638,12 @@
             "state" : "translated",
             "value" : "打開 Althaeion 授權本機聽寫，以便語音接不通時把錄音轉成文字。"
           }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open Althaeion to allow on-device speech recognition for when voice can’t connect."
+          }
         }
       }
     },
@@ -526,6 +676,12 @@
             "state" : "translated",
             "value" : "Althaeion 已開始處理後連線中斷，未重複送出前半句。請確認後半句是否已收到。"
           }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Connection lost after Althaeion started working. Nothing was sent again. Check whether the rest of what you said went through."
+          }
         }
       }
     },
@@ -541,6 +697,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Althaeion 已開始處理後連線中斷，僅將確定未送出的尾段轉成文字送出。請確認剛才那部分是否已執行，避免重複操作。"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Connection lost after Althaeion started working. Only the unsent end will be sent as text. Check whether the earlier part was already handled."
           }
         }
       }
@@ -558,6 +720,12 @@
             "state" : "translated",
             "value" : "Althaeion 沒能在背景取得麥克風，所以打開 Althaeion 來說話。"
           }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Althaeion couldn’t capture the microphone in the background, so it opens to talk."
+          }
         }
       }
     },
@@ -573,6 +741,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Althaeion 沒能在背景取得麥克風，請打開 Althaeion 來說話。"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Althaeion couldn’t capture the microphone in the background. Open Althaeion to talk."
           }
         }
       }
@@ -590,6 +764,12 @@
             "state" : "translated",
             "value" : "請先允許 Althaeion 使用麥克風。"
           }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Allow Althaeion to use the microphone first."
+          }
         }
       }
     },
@@ -605,6 +785,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "重新連接 Althaeion"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reconnect Althaeion"
           }
         }
       }

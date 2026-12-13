@@ -299,6 +299,12 @@
             "state" : "translated",
             "value" : "在 Althaeion 裡回答"
           }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Answer in Althaeion"
+          }
         }
       }
     },
@@ -1958,6 +1964,12 @@
             "state" : "translated",
             "value" : "Althaeion Runner"
           }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Althaeion Runner"
+          }
         }
       }
     },
@@ -1997,6 +2009,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "缺少 Althaeion Runner"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Althaeion Runner Missing"
           }
         }
       }
@@ -2856,6 +2874,12 @@
             "state" : "translated",
             "value" : "說完後，再執行一次「隨時 Althaeion」轉成文字。"
           }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Run Althaeion Anytime again to send as text."
+          }
         }
       }
     },
@@ -2872,6 +2896,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "和 Althaeion 對話"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Talk with Althaeion"
           }
         }
       }

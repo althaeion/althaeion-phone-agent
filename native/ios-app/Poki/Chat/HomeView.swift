@@ -124,7 +124,7 @@ struct PokiPicture: View {
         PokiPortrait(mood: mood, side: HomeMotion.homeAvatar, pokes: pokes)
             .scaleEffect(side / HomeMotion.homeAvatar)
             .frame(width: side, height: side)
-            .shadow(color: dark ? Color(hex: 0x3C8DFF).opacity(0.35) : Color(hex: 0x0177FD).opacity(0.18), radius: dark ? 8 : 7, y: 4)
+            .shadow(color: dark ? Color(hex: 0xFF5C93).opacity(0.35) : Color(hex: 0xFF5C93).opacity(0.18), radius: dark ? 8 : 7, y: 4)
     }
 }
 
