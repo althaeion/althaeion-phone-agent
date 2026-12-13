@@ -59,6 +59,12 @@ jobs:
           xcrun simctl boot "$UDID"
           xcrun simctl bootstatus "$UDID" -b
           xcrun simctl install "$UDID" build/sim/Build/Products/Debug-iphonesimulator/Poki.app
+          # A phone in use has opened Settings before. On this fresh simulator its FIRST launch took 14 s (13/12,
+          # run 49114084632), past the 9 s the agent's "do" waits, though Settings did open. Open it once first,
+          # as Poki's own workflows make a fresh simulator look like a used phone (ios-core.yml).
+          xcrun simctl launch "$UDID" com.apple.Preferences > /dev/null || true
+          sleep 15
+          xcrun simctl terminate "$UDID" com.apple.Preferences || true
       - name: Chat with Althaeion Agent (scripted model)
         run: |
           set -o pipefail
