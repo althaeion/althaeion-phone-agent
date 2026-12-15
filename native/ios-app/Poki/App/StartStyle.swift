@@ -62,10 +62,10 @@ struct StartGround: View {
     static let quietInk = Color.white.opacity(0.82)
 
     var body: some View {
-        if design == .tiles && hello {
-            HomeBackdrop(home: true, working: false, frozen: true).ignoresSafeArea()
-        } else {
-            Self.blue.ignoresSafeArea()
+        // Althaeion 15/12: the desktop app's flowing ribbon under the whole start flow, darker behind the steps.
+        ZStack {
+            LiquidRibbon()
+            Color.black.opacity(hello ? 0.28 : 0.55).ignoresSafeArea()
         }
     }
 }

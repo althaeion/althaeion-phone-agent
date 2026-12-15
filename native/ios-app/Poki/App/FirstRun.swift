@@ -210,7 +210,8 @@ struct WelcomeHello: View {
             let showsWords = stage == .hello
 
             ZStack(alignment: .topLeading) {
-                if let bear = art.bearPicture {
+                // Althaeion 15/12: no mascot over the ribbon (the hello is the app's title, like the computer).
+                if false, let bear = art.bearPicture {
                     Image(uiImage: bear)
                         .resizable()
                         .frame(width: art.bear.width, height: art.bear.height)
@@ -254,11 +255,12 @@ struct WelcomeHello: View {
         VStack(spacing: 22) {
             VStack(spacing: 8) {
                 Text(verbatim: headline)
-                    .font(Prominent.font(size: 22, relativeTo: .title2, .semibold))
-                    .foregroundStyle(Color(.label))
+                    .font(.system(size: 42, weight: .ultraLight))
+                    .tracking(-1.2)
+                    .foregroundStyle(StartGround.ink)
                 Text(verbatim: line)
                     .font(.allo(.body))
-                    .foregroundStyle(Tint.homeSecondary)
+                    .foregroundStyle(StartGround.quietInk)
             }
             .multilineTextAlignment(.center)
             .fixedSize(horizontal: false, vertical: true)
@@ -286,7 +288,7 @@ struct WelcomeHello: View {
 
     private var headline: String {
         switch kind {
-        case .firstRun: AppLocalization.text(LocalizedStringResource("Hello, I’m Poki"))
+        case .firstRun: AppLocalization.text(LocalizedStringResource("One AI, every tool."))
         case .update(let version): AppLocalization.text(LocalizedStringResource("Poki \(version) Is Here"))
         }
     }
