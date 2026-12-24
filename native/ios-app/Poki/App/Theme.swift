@@ -44,29 +44,37 @@ enum Tint {
     static let fill = Color(.secondarySystemBackground)
     /// A hairline around a blue block in dark, where a shadow would read as a glow; nothing in light.
     static let ring = Color(UIColor { $0.userInterfaceStyle == .dark ? UIColor(white: 1, alpha: 0.18) : .clear })
-    /// The soft shadow under a blue block in light (the prototype's 0 6 18, blue at 22 %); none in dark.
-    static let blueShadow = Color(UIColor { $0.userInterfaceStyle == .dark ? .clear : UIColor(hex: 0xFF5C93).withAlphaComponent(0.22) })
-    /// The conversation's page (ESP-376): a cool paper white in light, a blue-black in dark.
-    static let page = Color(light: 0xF6F6F4, dark: 0x0A0A0A)
-    /// The conversations drawer, in the home light's own colours and still: a pale blue white in light,
-    /// the deep blue of the home page's dark middle in dark.
-    static let sidebar = Color(light: 0xFCEFF3, dark: 0x290813)
-    /// The drawer's selected row, a breath of Poki's blue.
-    static let sidebarSelected = Color(UIColor { $0.userInterfaceStyle == .dark ? UIColor(hex: 0xFF5C93).withAlphaComponent(0.18) : UIColor(hex: 0xFF5C93).withAlphaComponent(0.08) })
-    /// The drawer's faint day headings, a blue grey.
-    static let sidebarHeading = Color(light: 0x7D8BA6, dark: 0xAA6F83)
-    /// The Settings gear in the drawer: a deep navy in light, a pale blue in dark.
-    static let sidebarInk = Color(light: 0x571B2F, dark: 0xF2C9D7)
+    /// The soft shadow under a coloured block in light; none in dark.
+    static let blueShadow = Color(UIColor { $0.userInterfaceStyle == .dark ? .clear : UIColor(white: 0, alpha: 0.10) })
+    // The surfaces of the Althaeion application (24/12; ui/telephone.html, --fond, --panneau, --trait): one
+    // page, one panel on it and one fine edge, all neutral, so only what matters has a colour.
+    /// The page.
+    static let page = Color(light: 0xFFFFFF, dark: 0x191919)
+    /// The ground of a page of grouped rows (Settings), a step from the system's own cards on it.
+    static let grouped = Color(light: 0xF4F4F4, dark: 0x111111)
+    /// A panel on the page: a round button, a pill, the message field, a card.
+    static let panel = Color(light: 0xFAFAFA, dark: 0x1F1F1F)
+    /// The fine edge of a panel, and its second frame.
+    static let edge = Color(UIColor { $0.userInterfaceStyle == .dark ? UIColor(white: 0.93, alpha: 0.14) : UIColor(white: 0, alpha: 0.10) })
+    /// The conversations drawer.
+    static let sidebar = Color(light: 0xFAFAFA, dark: 0x1F1F1F)
+    /// The drawer's selected row.
+    static let sidebarSelected = Color(UIColor { $0.userInterfaceStyle == .dark ? UIColor(white: 1, alpha: 0.08) : UIColor(white: 0, alpha: 0.05) })
+    /// The drawer's faint day headings.
+    static let sidebarHeading = Color(light: 0x6B6B6B, dark: 0x9A9A9A)
+    /// The Settings gear in the drawer.
+    static let sidebarInk = Color(light: 0x1D1D1F, dark: 0xEDEDED)
     /// The round ground of Poki's picture in the top bar.
-    static let portrait = Color(light: 0xFFE3EC, dark: 0x480C20)
+    static let portrait = Color(light: 0xF2F2F2, dark: 0x242424)
     /// The shadow under Poki's white bubble (0 2 12, ink at 5 %); none in dark.
     static let bubbleShadow = Color(UIColor { $0.userInterfaceStyle == .dark ? .clear : UIColor(hex: 0x11191C).withAlphaComponent(0.05) })
-    /// Words on the home page's gradient, each measured there for contrast (ESP-376's table, 5.3 to 7.8
-    /// against the least favourable pixels): the line under the title, the message field's
-    /// placeholder, and the line under the bear when it rests.
-    static let homeSecondary = Color(light: 0x5F676C, dark: 0x8E959A)
-    static let homePlaceholder = Color(light: 0x3D4549, dark: 0xC7CCD6)
-    static let homeNote = Color(light: 0x444C51, dark: 0xC7CCD6)
+    /// Words on the home page's ribbon: white, and white dimmed onto the ribbon for the quieter line.
+    /// The large type reads at 3 to 1 or better on the ribbon's coral and ochre.
+    static let onRibbon = Color.white
+    static let onRibbonQuiet = Color(hex: 0xFFF3E6)
+    /// The quieter words of the welcome, over the ribbon, and the message field's placeholder on its panel.
+    static let homeSecondary = Color(light: 0x1D1D1F, dark: 0xEDEDED)
+    static let homePlaceholder = Color(light: 0x6B6B6B, dark: 0xA3A3A3)
     /// The hairline around a card and around a picture on it: the prototype's line (#EEEEF0, #25282D),
     /// which is the system's lightest grey but one.
     static let line = Color(.systemGray5)

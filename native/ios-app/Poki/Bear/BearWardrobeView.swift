@@ -158,11 +158,7 @@ struct BearCustomizationView: View {
         .softTopEdge()
         .animation(reduceMotion ? .easeInOut(duration: 0.15) : .spring(duration: 0.3, bounce: 0), value: BearWardrobe.shared.selection)
         .background {
-            LinearGradient(
-                stops: [.init(color: Tint.page, location: 0), .init(color: Tint.page, location: 0.56),
-                        .init(color: Color(light: 0xF282A7, dark: 0xDC2E68), location: 1)],
-                startPoint: .top, endPoint: .bottom
-            ).ignoresSafeArea()
+            Tint.grouped.ignoresSafeArea()
         }
     }
 

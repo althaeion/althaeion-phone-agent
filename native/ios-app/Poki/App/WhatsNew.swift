@@ -369,23 +369,7 @@ struct WhatsNewView: View {
     }
 
     private var backdrop: some View {
-        LinearGradient(
-            stops: dark
-                ? [
-                    .init(color: Color(hex: 0x680D2B), location: 0.0),
-                    .init(color: Color(hex: 0x360817), location: 0.28),
-                    .init(color: Tint.page, location: 0.56),
-                    .init(color: Tint.page, location: 1.0),
-                ]
-                : [
-                    .init(color: Color(hex: 0xFFDCE8), location: 0.0),
-                    .init(color: Color(hex: 0xFEEDF3), location: 0.26),
-                    .init(color: Tint.page, location: 0.54),
-                    .init(color: Tint.page, location: 1.0),
-                ],
-            startPoint: .top,
-            endPoint: .bottom
-        )
+        Tint.page
         .ignoresSafeArea()
     }
 
@@ -395,9 +379,9 @@ struct WhatsNewView: View {
                 if dark {
                     RadialGradient(
                         stops: [
-                            .init(color: Color(hex: 0xFF4C88).opacity(0.34), location: 0.0),
-                            .init(color: Tint.blue.opacity(0.14), location: 0.36),
-                            .init(color: Tint.blue.opacity(0.0), location: 0.68),
+                            .init(color: Color.white.opacity(0.10), location: 0.0),
+                            .init(color: Color.white.opacity(0.04), location: 0.36),
+                            .init(color: Color.white.opacity(0.0), location: 0.68),
                         ],
                         center: .center,
                         startRadius: 0,
@@ -408,8 +392,8 @@ struct WhatsNewView: View {
                     RadialGradient(
                         stops: [
                             .init(color: Color.white.opacity(0.92), location: 0.0),
-                            .init(color: Color(hex: 0xFFE3EC).opacity(0.42), location: 0.38),
-                            .init(color: Color(hex: 0xFFE3EC).opacity(0.0), location: 0.70),
+                            .init(color: Color.white.opacity(0.42), location: 0.38),
+                            .init(color: Color.white.opacity(0.0), location: 0.70),
                         ],
                         center: .center,
                         startRadius: 0,
@@ -466,7 +450,7 @@ struct WhatsNewView: View {
                         )
                     )
                     .shadow(
-                        color: dark ? .clear : Color(hex: 0x781838).opacity(0.07),
+                        color: dark ? .clear : Color.black.opacity(0.07),
                         radius: 5,
                         y: 2
                     )
@@ -485,7 +469,7 @@ struct WhatsNewView: View {
             ForEach(Array(release.items.enumerated()), id: \.element.id) { index, item in
                 if index > 0 {
                     Rectangle()
-                        .fill(dark ? Color.white.opacity(0.09) : Color(hex: 0xF7EEF1))
+                        .fill(dark ? Color.white.opacity(0.09) : Color(hex: 0xF4F4F4))
                         .frame(height: 1)
                         .padding(.leading, dividerLeading)
                         .padding(.trailing, 16)
@@ -523,7 +507,7 @@ struct WhatsNewView: View {
         }
         .padding(.vertical, 8)
         .background(
-            shape.fill(dark ? Color(hex: 0x29141B).opacity(0.90) : Color.white.opacity(0.94))
+            shape.fill(dark ? Color(hex: 0x1F1F1F) : Color.white.opacity(0.94))
         )
         .clipShape(shape)
         .overlay(

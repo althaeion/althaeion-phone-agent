@@ -1,5 +1,5 @@
-// The Lock Screen card's fog-blue ground (ESP-344 定稿规格, sections 6 and 12): a mesh in the home
-// page's blues, a soft light behind the bear, light and dark.
+// The Lock Screen card's ground (ESP-344 定稿规格, sections 6 and 12), in the coral and ochre of Althaeion's
+// ribbon since 24/12: a mesh in the home page's colours, a soft light behind the bear, light and dark.
 // Source: this repository's local branch proto/esp-344-island-glow (31df16b7), Shared/ActivityTrial.swift
 // and Shared/ActivityTrialViews.swift, the prototype pane's trial code, with its switches taken out.
 import SwiftUI
@@ -31,15 +31,15 @@ struct CardSkin {
     static let haloRadius = 0.64
 
     static let light = CardSkin(
-        rows: [(0, [0xFC3E7D, 0xF20A57, 0xE60A53, 0xDC2763]),
-               (0.52, [0xFA427F, 0xF00855, 0xE20C53, 0xDA2B65]),
-               (1, [0xF74A84, 0xF40F5B, 0xE61259, 0xDE346D])],
-        halo: (0xFFE2EC, 0.42), rim: 0xCE084A, tint: 0xEE0A56)
+        rows: [(0, [0xC24C42, 0xB8463D, 0xB24B34, 0xA8671A]),
+               (0.52, [0xC04B41, 0xB4443B, 0xAE5228, 0xA66E0E]),
+               (1, [0xBC4A40, 0xB04A38, 0xAA5E1C, 0xA67600])],
+        halo: (0xFFE9D2, 0.36), rim: 0x93392F, tint: 0xB8463D)
     static let dark = CardSkin(
-        rows: [(0, [0x8A0B35, 0xC00C48, 0xB0174A, 0x6E1432]),
-               (0.55, [0xB00E44, 0xD81254, 0xC81B55, 0x931C44]),
-               (1, [0xD81254, 0xF01A61, 0xE02060, 0xB82455])],
-        halo: (0xFF3C7D, 0.46), rim: 0x680627, tint: 0xBE0E49)
+        rows: [(0, [0x6E2B25, 0x853029, 0x7E3622, 0x5E3A0F]),
+               (0.55, [0x82322B, 0x96372F, 0x8E411F, 0x73500A]),
+               (1, [0x96372F, 0xA23D33, 0x974A1C, 0x835D04])],
+        halo: (0xFF9A6B, 0.36), rim: 0x4E1D18, tint: 0x853029)
 
     static func skin(dark: Bool) -> CardSkin { dark ? .dark : .light }
 

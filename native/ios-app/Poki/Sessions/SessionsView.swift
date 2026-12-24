@@ -100,12 +100,12 @@ struct SessionsView: View {
                         .frame(width: controlSize.side, height: controlSize.side)
                 }
                 .font(.allo(.body, .semibold))
-                .foregroundStyle(.white)
+                .foregroundStyle(Tint.onSolid)
                 .contentShape(.capsule)
             }
             .buttonStyle(.plain)
-            // Poki's blue, the send button's own.
-            .glassSurface(in: Capsule(), tint: Tint.blue, interactive: true)
+            // The page's main button, filled as the send button is.
+            .glassSurface(in: Capsule(), tint: Tint.solid, interactive: true)
             .opacity(chat.running ? 0.5 : 1)
             .disabled(chat.running)
             .accessibilityLabel(Text("New Conversation"))

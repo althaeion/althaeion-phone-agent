@@ -11,7 +11,11 @@ Poki carries. It is not Poki and is not made or endorsed by the Poki project.
 2. **Another name and our own identifiers.** Display name « Althaeion Agent »; bundle identifiers `app.althaeion.agent` (app
    group `group.app.althaeion.agent`); « Poki » in what a person reads becomes « Althaeion » (display calls and string catalogs
    only — code identifiers, URL schemes and protocol headers are code, not brand): `scripts/althaeion-rebrand-text.mjs`.
-3. **Notices kept.** `LICENSE`, `THIRD_PARTY_NOTICES.md` and the copyright lines are unchanged.
+3. **The Althaeion look (24/12).** Poki's Liquid Glass surfaces are flat panels with a fine edge, the message field and the
+   cards in a double frame (`Poki/App/Glass.swift`); the home page has the ribbon of Althaeion's phone page
+   (`Poki/HomeRibbon.mp4`, `Poki/Chat/HomeBackdrop.swift`) and the other pages are plain and neutral (`Tint` in
+   `Poki/App/Theme.swift`). Written on Windows: its syntax is checked, it has NOT been compiled yet.
+4. **Notices kept.** `LICENSE`, `THIRD_PARTY_NOTICES.md` and the copyright lines are unchanged.
 
 ## Still to do before a build is distributed (needs a Mac)
 

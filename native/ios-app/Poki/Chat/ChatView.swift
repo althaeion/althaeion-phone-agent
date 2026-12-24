@@ -182,8 +182,11 @@ struct ChatView: View {
                      pick: { model.prepareForTask(); chat.setDraftActivity(true); draft.wrappedValue = $0; writing = true }) {
                 if home, let update { UpdatePill(version: update, open: openUpdates) }
                 if home, let hint = homeHint {
+                    // Over the ribbon the small line has a panel of its own to be read on.
                     SetupHintLine(hint: hint, openSetupStep: openSetupStep, openSetup: openSetup, openModel: openModel,
                                   openAgents: openAgents, openUpdates: openUpdates)
+                        .padding(.vertical, 6)
+                        .glassSurface(in: RoundedRectangle(cornerRadius: 20, style: .continuous))
                 }
             }
             .allowsHitTesting(home)
@@ -2258,9 +2261,9 @@ struct ComposerInputView: View {
             Image(systemName: running ? "stop.fill" : canSend ? "arrow.up" : "waveform")
                 .font(.allo(.body, .semibold))
                 .contentTransition(.symbolEffect(.replace))
-                .foregroundStyle(running ? Tint.onSolid : .white)
+                .foregroundStyle(Tint.onSolid)
                 .frame(width: buttonDiameter, height: buttonDiameter)
-                .background(running ? Tint.solid : Tint.blue, in: .circle)
+                .background(Tint.solid, in: .circle)
                 .overlay {
                     if running {
                         // How far the task is; a short arc from the start, so it reads as a ring.

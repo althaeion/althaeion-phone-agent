@@ -223,7 +223,7 @@ private struct SettingsPageStyle: ViewModifier {
             .listStyle(.insetGrouped)
             .scrollContentBackground(.hidden)
             .background {
-                if let startDesign { StartGround(design: startDesign) } else { HomeBackdrop(home: true, working: false, frozen: true) }
+                if let startDesign { StartGround(design: startDesign) } else { Tint.grouped.ignoresSafeArea() }
             }
             // The soft edge under the title on every settings page, the welcome's setup list included:
             // left to the system there, the large title collapsed into a nearly opaque band with a

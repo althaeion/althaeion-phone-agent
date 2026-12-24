@@ -150,5 +150,5 @@ private struct EffectNoBlur: View {
 
 extension BrandBand {
     /// The band's blues with its two lightest once more, as the six colours the edge light moves between.
-    static var glow: [Color] { colours + [Color(hex: 0xF74A84), Color(hex: 0xFFA9C6)] }
+    static var glow: [Color] { colours + [Color(hex: 0xB98600), Color(hex: 0xE9C27A)] }
 }

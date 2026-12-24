@@ -124,7 +124,7 @@ struct PokiPicture: View {
         PokiPortrait(mood: mood, side: HomeMotion.homeAvatar, pokes: pokes)
             .scaleEffect(side / HomeMotion.homeAvatar)
             .frame(width: side, height: side)
-            .shadow(color: dark ? Color(hex: 0xFF5C93).opacity(0.35) : Color(hex: 0xFF5C93).opacity(0.18), radius: dark ? 8 : 7, y: 4)
+            .shadow(color: .black.opacity(dark ? 0.30 : 0.14), radius: 8, y: 4)
     }
 }
 
@@ -356,7 +356,7 @@ struct UpdatePill: View {
     var body: some View {
         Button(action: open) {
             HStack(spacing: 6) {
-                Image(systemName: "arrow.down.circle.fill").foregroundStyle(Tint.blue)
+                Image(systemName: "arrow.down.circle.fill").foregroundStyle(Color(.label))
                 Text("Update Available").foregroundStyle(Color(.label))
             }
             .font(.allo(.subheadline, .medium))
@@ -461,27 +461,23 @@ enum HomeGreeting {
     static var ask: String { AppLocalization.text(LocalizedStringResource("What should Poki do?")) }
 }
 
-/// The greeting as the home page draws it, for the time `date` falls in: the hello in ink and the
-/// question in grey under it, centred under Poki's picture. Allo Rounded Bold 28, prominent text as
-/// the conversations' "Poki" title is (the owner, Nov 20 2026: it was the system font), tracked in a
-/// little, with no space between the lines.
+/// The greeting as the home page draws it, for the time `date` falls in: two lines of large, light type at
+/// the leading edge, white on the ribbon in both appearances, as the title of Althaeion's own home page is.
 struct HomeGreetingView: View {
     var date: Date
-    @Environment(\.colorScheme) private var scheme
     @ScaledMetric(relativeTo: .title) private var size: CGFloat = 28
 
     var body: some View {
-        let dark = scheme == .dark
-        VStack(spacing: 0) {
+        VStack(alignment: .leading, spacing: 0) {
             Text(verbatim: HomeGreeting.hello(at: date))
-                .foregroundStyle(dark ? Color(hex: 0xF4F4F1) : Color(hex: 0x111110))
+                .foregroundStyle(Tint.onRibbon)
             Text(verbatim: HomeGreeting.ask)
-                .foregroundStyle(dark ? Color(hex: 0x8D8D87) : Color(hex: 0x6F6F69))
+                .foregroundStyle(Tint.onRibbonQuiet)
                 .fixedSize(horizontal: false, vertical: true)
         }
-        .font(Prominent.font(size: 28, relativeTo: .title, .bold))
-        .tracking(-0.3 * size / 28)
-        .multilineTextAlignment(.center)
+        .font(Prominent.font(size: 28, relativeTo: .title, .medium))
+        .tracking(-0.6 * size / 28)
+        .multilineTextAlignment(.leading)
         // Read as one sentence: in Chinese the hello's comma runs on into the question.
         .accessibilityElement(children: .ignore)
         .accessibilityLabel(Text(verbatim: HomeGreeting.spoken(at: date)))
@@ -571,7 +567,7 @@ struct HomePage<Footer: View>: View {
 
     private func content(inset: CGFloat, height: CGFloat, scrolls: Bool) -> some View {
         VStack(spacing: 0) {
-            VStack(spacing: 12) {
+            VStack(alignment: .leading, spacing: 12) {
                 // Poki's picture, 16 points over the greeting (board 头像位置 丙); the chat draws it here.
                 Color.clear.frame(width: sizes.homeAvatar, height: sizes.homeAvatar)
                     .picturePlace(.home)
@@ -579,7 +575,8 @@ struct HomePage<Footer: View>: View {
                 HomeGreetingView(date: greetedAt)
                 footer()
             }
-            .multilineTextAlignment(.center)
+            .multilineTextAlignment(.leading)
+            .frame(maxWidth: .infinity, alignment: .leading)
             .padding(.horizontal, 24)
             // The board's picture 258 points from the screen's top, the greeting 354: under the top
             // bar, whose middle keeps the chat's picture and name in height, that is 112 points.
@@ -723,7 +720,7 @@ private struct ShortcutPill: View {
             .frame(minHeight: min(64, max(44, pillHeight)))
             .contentShape(.rect)
         }
-        .pillButtonStyle(row: row)
+        .pillButtonStyle()
         .background(ScreenPlace(probe: place))
         // Under the glass: on the outside, the glass took the long press and the pill fired as a tap.
         .simultaneousGesture(LongPressGesture(minimumDuration: 0.4).onEnded { _ in hold(place.frame) })
@@ -787,17 +784,8 @@ private struct ShortcutMenu: View {
     }
 }
 
-/// The suggestion pills' surface. They go by over the home light, which is never still, so live glass
-/// on them sampled and refracted a changing picture every frame they moved. Here the surface is drawn
-/// as that glass looks over the light (a sheet of the light's own colour, a bright rim inside the edge) and it
-/// samples nothing, so a pill that only moves is not drawn again. A press lifts the pill a little, as
-/// the glass's own reaction to a touch did. Reduce Transparency makes the sheet opaque and Increase
-/// Contrast gives it a firmer edge.
-///
-/// Not yet the default: laid beside the live glass it shows (the glass bends the light at a pill's ends
-/// and, in dark mode, has a fine dark edge), so the owner chooses from the two side by side first. Until
-/// then the pills stay live glass. `drawnByDefault` turns the drawn surface on for every build;
-/// `-pokiPerf drawnPills` turns it on in a debug build, and `pillsNoGlass` draws no surface at all.
+/// The suggestion pills' surface: the panel every control has (`Glass.swift`), drawn by the button's style so
+/// that a pill that only goes by is not drawn again. A press lifts the pill a little.
 /// Lightweight content signature for `Marquee` so unrelated parent redraws do not rebuild all pill copies.
 private struct MarqueeIdeaKey: Hashable {
     var id: String
@@ -813,14 +801,13 @@ private struct MarqueeRowSignature: Hashable {
 }
 
 enum PillLook {
-    static let drawnByDefault = true
-    static var drawn: Bool { (drawnByDefault || PerfSwitch.on(.drawnPills)) && !PerfSwitch.on(.pillsNoGlass) }
-    static var live: Bool { !drawn && !PerfSwitch.on(.pillsNoGlass) }
+    static var drawn: Bool { !PerfSwitch.on(.pillsNoGlass) }
+    static let live = false
 }
 
 extension View {
-    @ViewBuilder fileprivate func pillButtonStyle(row: Int) -> some View {
-        if PillLook.drawn { buttonStyle(PillButtonStyle(row: row)) } else { buttonStyle(.plain) }
+    @ViewBuilder fileprivate func pillButtonStyle() -> some View {
+        if PillLook.drawn { buttonStyle(PillButtonStyle()) } else { buttonStyle(.plain) }
     }
 
     @ViewBuilder fileprivate func livePillGlass() -> some View {
@@ -829,49 +816,26 @@ extension View {
 }
 
 private struct PillButtonStyle: ButtonStyle {
-    /// 0 for the top row, 1 for the bottom one: they sit over different parts of the light.
-    var row: Int
-
     func makeBody(configuration: Configuration) -> some View {
         configuration.label
-            .background { PillSheet(row: row, pressed: configuration.isPressed) }
+            .background { PillSheet(pressed: configuration.isPressed) }
             .scaleEffect(configuration.isPressed ? PillSheet.pressScale : 1)
             .animation(.spring(response: 0.3, dampingFraction: 0.65), value: configuration.isPressed)
     }
 }
 
-/// The numbers are read off the live glass over the home light in the simulator (iOS 27, the light
-/// held at one moment): the sheet as the colour and share that, laid over the light, gives the glass's
-/// colour inside the pill; a bright rim three pixels wide inside the edge; in light mode a darker line
-/// two pixels wide just outside it.
 private struct PillSheet: View {
-    var row: Int
     var pressed: Bool
-    @Environment(\.colorScheme) private var scheme
-    @Environment(\.accessibilityReduceTransparency) private var reduceTransparency
     @Environment(\.colorSchemeContrast) private var contrast
 
     static let pressScale: CGFloat = 1.04
-    /// Light: one sheet for both rows. Dark: the glass brightens the deeper blue under the bottom row more.
-    static let light = (sheet: Color(red: 221 / 255, green: 252 / 255, blue: 1), share: 0.55)
-    static let dark = [(sheet: Color(red: 57 / 255, green: 134 / 255, blue: 1), share: 0.32),
-                       (sheet: Color(red: 24 / 255, green: 109 / 255, blue: 1), share: 0.74)]
-    static let rim = (light: Color.white.opacity(0.75), dark: Color(red: 80 / 255, green: 170 / 255, blue: 1).opacity(0.55))
-    static let outline = Color.black.opacity(0.13)
 
     var body: some View {
-        let dark = scheme == .dark, shape = Capsule()
-        let tone = dark ? Self.dark[min(max(row, 0), 1)] : Self.light
-        let share = min(1, tone.share + (pressed ? 0.15 : 0))
+        let shape = Capsule()
         ZStack {
-            if reduceTransparency {
-                shape.fill(Color(.secondarySystemBackground))
-            } else {
-                shape.fill(tone.sheet.opacity(share))
-            }
-            shape.strokeBorder(contrast == .increased ? Color(.separator) : dark ? Self.rim.dark : Self.rim.light, lineWidth: 1)
-            if !dark { shape.inset(by: -1 / 3).stroke(Self.outline, lineWidth: 2 / 3) }
+            shape.fill(Tint.panel)
+            if pressed { shape.fill(Color(.label).opacity(0.06)) }
+            shape.strokeBorder(contrast == .increased ? Color(.separator) : Tint.edge, lineWidth: 1)
         }
     }
 }
-

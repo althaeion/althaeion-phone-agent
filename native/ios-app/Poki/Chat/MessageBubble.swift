@@ -45,10 +45,12 @@ struct MessageBubble: View {
                     .font(.allo(.body))
                     .accessibilityLabel(Text(verbatim: text))
                     .fixedSize(horizontal: false, vertical: true)
-                    .foregroundStyle(direction == .guest ? Tint.onSolid : Color.white)
+                    .foregroundStyle(direction == .guest ? Tint.onSolid : Color(.label))
                     .padding(.vertical, min(12, verticalInset))
                     .padding(.horizontal, min(18, horizontalInset))
-                    .background(direction == .guest ? Tint.solid : Tint.blue, in: shape)
+                    .background(direction == .guest ? Tint.solid : Tint.panel, in: shape)
+                    // Your words sit in a panel with a fine edge, as in Althaeion's own chat.
+                    .overlay { shape.stroke(direction == .guest ? Color.clear : Tint.edge, lineWidth: 2) }
                     // The bubble is one flat layer with its own outline, so the lifted copy of it (the
                     // long press) is cut to the same outline and the small corner stays where it is.
                     .clipShape(shape)
@@ -96,7 +98,7 @@ struct MessageBubble: View {
             case .text(let words):
                 return line + Text(verbatim: words)
             case .app(let app, let words):
-                let data = PillTextAttachmentData(app: app, text: words, font: font, onAccent: true)
+                let data = PillTextAttachmentData(app: app, text: words, font: font, onAccent: false)
                 guard let image = PillView.image(data, scale: displayScale, dark: scheme == .dark) else { return line + Text(verbatim: words) }
                 return line + Text(Image(uiImage: image)).baselineOffset(data.baselineOffset)
             }

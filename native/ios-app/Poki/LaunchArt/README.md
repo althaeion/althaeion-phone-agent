@@ -8,7 +8,7 @@ light fades into the light itself.
 
 | File | What | Made by |
 | --- | --- | --- |
-| `LaunchBackdrop.png`, `LaunchBackdropDark.png` | The home page's light at rest, in light and in dark, 402 by 874 points at one pixel a point | `scripts/make-launch-backdrop.sh`, which has a Debug build draw `HomeBackdrop` itself |
+| `LaunchBackdrop.png`, `LaunchBackdropDark.png` | The first frame of the home page's ribbon (`Poki/HomeRibbon.mp4`), as it is and under Dark Mode's 12 % shade, 402 by 874 points at one pixel a point | ffmpeg, from the film: `-frames:v 1 -vf scale=402:874:flags=lanczos`, and `colorchannelmixer` at 0.88 for dark |
 | `LaunchBear.png` | The bear cut out of the app icon, on a clear ground | The design's own cut-out |
 | `LaunchScreen.storyboard` | The launch screen's template | By hand; `make-assets.sh` writes `Poki/LaunchScreen.storyboard` from it |
 
@@ -31,7 +31,7 @@ older app and found none. So:
 
 `make-assets.sh` also keeps the loose word, dark word and light in `Poki/LaunchImages` for the welcome's
 hello and the tests. The word's colour and weight are set once, at the top of `make-launch-art.swift`.
-After a change to the home page's light, run `make-launch-backdrop.sh` again.
+After a change to the film, make the two pictures again.
 
 SplashBoard checks the launch screen's files against the app's code signature. An app with no sealed
 resources (a Simulator build signed only at link time, `CODE_SIGNING_ALLOWED=NO`) gets no launch image
