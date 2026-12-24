@@ -194,9 +194,10 @@ final class ComputerLink {
             }
             await done(id, reply); startScreen(); return
         case "photos":
-            reply = photosAllowed ? await PhotoShelf.list(from: max(0, (order["debut"] as? NSNumber)?.intValue ?? 0)) : ["ok": false, "reason": "On the iPhone, open Althaeion, My computer, Settings, and turn on “Photos on my computer”."]
+            if photosAllowed { reply = await PhotoShelf.list(from: max(0, (order["debut"] as? NSNumber)?.intValue ?? 0)) }
+            else { reply = ["ok": false, "reason": "On the iPhone, open Althaeion, My computer, Settings, and turn on “Photos on my computer”."] }
         case "photo":
-            reply = photosAllowed ? await send(photo: order["photo"] as? String ?? "") : ["ok": false, "reason": "Not allowed on the iPhone."]
+            if photosAllowed { reply = await send(photo: order["photo"] as? String ?? "") } else { reply = ["ok": false, "reason": "Not allowed on the iPhone."] }
         default: reply = ["ok": false, "reason": "Update the app on this iPhone."]
         }
         await done(id, reply)

@@ -183,10 +183,12 @@ final class ComputerPageController: UIViewController, WKNavigationDelegate, WKUI
         partagePhotos: () => E.photos, partagerPhotos: (o) => dire('photos', !!o), resteLie: () => E.lie, resterLie: (o) => dire('lie', !!o) }; })();
     """
 
+    private func tell(_ script: String) { web.evaluateJavaScript("(\(script)), 0", completionHandler: nil) }
+
     private func sayState() {
         let on: [String: Any] = ["ecran": link.sharesScreen && link.automationOpen(), "photos": link.photosAllowed, "lie": link.staysLinked, "mains": link.automationOpen(), "reveil": link.atHome && !link.macs.isEmpty && HomeNetwork.address() != nil]
         guard let d = try? JSONSerialization.data(withJSONObject: on) else { return }
-        web.evaluateJavaScript("window.__omiEtat && window.__omiEtat(\(String(decoding: d, as: UTF8.self)))")
+        tell("window.__omiEtat && window.__omiEtat(\(String(decoding: d, as: UTF8.self)))")
     }
 
     private func isComputer(_ host: String?, _ port: Int?) -> Bool { guard let host else { return false }; return link.host == (port == nil || port == 0 || port == 443 ? host : "\(host):\(port ?? 0)") }
@@ -201,7 +203,7 @@ final class ComputerPageController: UIViewController, WKNavigationDelegate, WKUI
         case "allume": UIApplication.shared.isIdleTimerDisabled = yes
         case "plein": bare(yes)
         case "notifier": if let t = body["v"] as? [String], t.count == 2, UIApplication.shared.applicationState != .active { link.notify(t[0], t[1]) }
-        case "chercher": Task { let before = link.host, found = await link.search(); if found { if before != link.host { link.opening = movedPage() }; loadComputer() } else { _ = try? await web.evaluateJavaScript("window.__pasTrouve && window.__pasTrouve(\(HomeNetwork.address() != nil))") } }
+        case "chercher": Task { let before = link.host, found = await link.search(); if found { if before != link.host { link.opening = movedPage() }; loadComputer() } else { tell("window.__pasTrouve && window.__pasTrouve(\(HomeNetwork.address() != nil))") } }
         case "reveiller": _ = link.wake()
         case "mains": ask("Turn Althaeion on first", "Your computer sees and uses this iPhone through Althaeion Agent. Close this page, turn it on, then come back here.", "Close this page") { [link] in link.shown = false }
         case "ecran":
@@ -229,7 +231,7 @@ final class ComputerPageController: UIViewController, WKNavigationDelegate, WKUI
     func orderPending() {
         guard ready, let type = link.orderLater, type.range(of: "^[a-z]{2,20}$", options: .regularExpression) != nil else { return }
         link.orderLater = nil
-        web.evaluateJavaScript("window.__telOrdre && window.__telOrdre({type:'\(type)'}) ? 1 : 0")
+        tell("window.__telOrdre && window.__telOrdre({type:'\(type)'})")
     }
 
     func ask(_ title: String, _ text: String, _ yes: String, _ then: @escaping () -> Void) {
