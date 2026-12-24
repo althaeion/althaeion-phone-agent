@@ -139,6 +139,8 @@ final class ComputerPageController: UIViewController, WKNavigationDelegate, WKUI
     var bare: (Bool) -> Void
     private var web: WKWebView!
     private var ready = false
+    /// The load that counts: a load replaced by another also "fails", and must not cover the new one.
+    private var loading: WKNavigation?
 
     init(link: ComputerLink, bare: @escaping (Bool) -> Void) { self.link = link; self.bare = bare; super.init(nibName: nil, bundle: nil) }
     required init?(coder: NSCoder) { fatalError("not from a storyboard") }
@@ -169,7 +171,7 @@ final class ComputerPageController: UIViewController, WKNavigationDelegate, WKUI
         guard isViewLoaded, let url = link.opening ?? link.home else { return }
         link.opening = nil; ready = false
         // Only a fragment changes (another code of the same computer): the page would not load again by itself.
-        web.stopLoading(); web.load(URLRequest(url: url, cachePolicy: .reloadIgnoringLocalCacheData))
+        web.stopLoading(); loading = web.load(URLRequest(url: url, cachePolicy: .reloadIgnoringLocalCacheData))
     }
 
     // MARK: What the page may ask (window.OmiApp, as in the Android app)
@@ -258,14 +260,15 @@ final class ComputerPageController: UIViewController, WKNavigationDelegate, WKUI
     }
 
     func webView(_ webView: WKWebView, didFinish navigation: WKNavigation!) {
+        guard webView.url?.scheme == "https" else { return }   // not the waiting page: the search goes on
         ready = true; sayState()
         Task { try? await Task.sleep(for: .seconds(1.2)); orderPending() }
     }
     func webView(_ webView: WKWebView, didFailProvisionalNavigation navigation: WKNavigation!, withError error: Error) {
-        guard (error as NSError).code != NSURLErrorCancelled || !ready else { return }
+        guard let current = loading, navigation === current, !ready else { return }   // a refused certificate is a "cancelled" load too
         web.loadHTMLString(Self.away, baseURL: nil)
         Task {
-            while !ready, view.window != nil {
+            while !ready, loading === current, view.window != nil {
                 let before = link.host
                 if await link.search() { if before != link.host { link.opening = movedPage() }; loadComputer(); return }
                 try? await Task.sleep(for: .seconds(8))

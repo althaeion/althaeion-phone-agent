@@ -7,6 +7,7 @@ import Network
 import Observation
 import Photos
 import PokiCore
+import Security
 import UIKit
 import UserNotifications
 
@@ -293,8 +294,9 @@ final class ComputerLink {
 
     /// The router gave the computer another address: the known one first, then the 254 of this home network. Its certificate is the proof.
     func search() async -> Bool {
+        let pin = self.pin
         guard atHome, !pin.isEmpty else { return paired }
-        let pin = pin, known = host.replacingOccurrences(of: ":\(Self.port)", with: "")
+        let known = host.replacingOccurrences(of: ":\(Self.port)", with: "")
         if await PinnedSession.isThere(known, pin: pin, seconds: 3) { return true }
         guard let mine = HomeNetwork.address() else { return false }
         let base = mine.split(separator: ".").prefix(3).joined(separator: ".")
@@ -411,8 +413,9 @@ private final class Ringer {
         d.append(contentsOf: Array("RIFF".utf8)); u32(36 + count * 2); d.append(contentsOf: Array("WAVEfmt ".utf8)); u32(16); u16(1); u16(1); u32(rate); u32(rate * 2); u16(2); u16(16)
         d.append(contentsOf: Array("data".utf8)); u32(count * 2)
         for i in 0..<count {
-            let t = Double(i) / Double(rate), note = t < 0.35 ? 1318.5 : t < 0.7 ? 1760.0 : 0, into = t.truncatingRemainder(dividingBy: 0.35)
-            let v = note == 0 ? 0 : sin(2 * .pi * note * t) * min(1, into * 60) * min(1, max(0, (0.35 - into) * 30)) * 0.95
+            let t = Double(i) / Double(rate), note: Double = t < 0.35 ? 1318.5 : t < 0.7 ? 1760.0 : 0, into = t.truncatingRemainder(dividingBy: 0.35)
+            let rise: Double = min(1, into * 60), fall: Double = min(1, max(0, (0.35 - into) * 30))
+            let v: Double = note == 0 ? 0 : sin(2 * Double.pi * note * t) * rise * fall * 0.95
             withUnsafeBytes(of: Int16(v * 32_000).littleEndian) { d.append(contentsOf: $0) }
         }
         return d
@@ -422,14 +425,15 @@ private final class Ringer {
 /// The person's gallery, as the computer shows it: small pictures first, the original only when it is chosen.
 private enum PhotoShelf {
     static func list(from start: Int) async -> [String: Any] {
-        await Task.detached(priority: .userInitiated) {
+        final class Small: @unchecked Sendable { var text = "" }
+        return await Task.detached(priority: .userInitiated) { () -> [String: Any] in
             let options = PHFetchOptions(); options.sortDescriptors = [NSSortDescriptor(key: "creationDate", ascending: false)]
             let all = PHAsset.fetchAssets(with: .image, options: options); var out: [[String: Any]] = []
             let asking = PHImageRequestOptions(); asking.isSynchronous = true; asking.resizeMode = .fast; asking.deliveryMode = .fastFormat; asking.isNetworkAccessAllowed = false
             for i in start..<max(start, min(all.count, start + 40)) {
-                let asset = all.object(at: i); var small = ""
-                PHImageManager.default().requestImage(for: asset, targetSize: CGSize(width: 260, height: 260), contentMode: .aspectFill, options: asking) { image, _ in small = image?.jpegData(compressionQuality: 0.68)?.base64EncodedString() ?? "" }
-                out.append(["id": asset.localIdentifier, "nom": PHAssetResource.assetResources(for: asset).first?.originalFilename ?? "photo.jpg", "jpeg": small])
+                let asset = all.object(at: i), small = Small()
+                PHImageManager.default().requestImage(for: asset, targetSize: CGSize(width: 260, height: 260), contentMode: .aspectFill, options: asking) { image, _ in small.text = image?.jpegData(compressionQuality: 0.68)?.base64EncodedString() ?? "" }
+                out.append(["id": asset.localIdentifier, "nom": PHAssetResource.assetResources(for: asset).first?.originalFilename ?? "photo.jpg", "jpeg": small.text])
             }
             return ["ok": true, "photos": out, "suite": all.count > start + 40]
         }.value
@@ -466,10 +470,10 @@ private final class PhoneHands: @unchecked Sendable {
     /// Nil when it was done; otherwise what the person at the computer reads.
     func carryOut(_ gesture: [String: Any], on picture: Picture) async -> String? {
         guard picture.width > 0 else { return nil }
+        let w = Double(picture.points.width), h = Double(picture.points.height)
         func number(_ key: String) -> Double { (gesture[key] as? NSNumber)?.doubleValue ?? 0 }
-        func x(_ key: String) -> JSON { .number(number(key) * picture.points.width / Double(picture.width)) }
-        func y(_ key: String) -> JSON { .number(number(key) * picture.points.height / Double(picture.height)) }
-        let w = picture.points.width, h = picture.points.height
+        func x(_ key: String) -> JSON { .number(number(key) * w / Double(picture.width)) }
+        func y(_ key: String) -> JSON { .number(number(key) * h / Double(picture.height)) }
         do {
             switch gesture["type"] as? String {
             case "tapxy": _ = try await runner.call("POST", "/wda/tap", ["x": x("x"), "y": y("y")])
