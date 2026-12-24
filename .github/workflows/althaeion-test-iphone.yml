@@ -25,6 +25,8 @@ jobs:
           XCODE="$(ls -d /Applications/Xcode_*.app | sort -V | tail -1)"
           sudo xcode-select -s "$XCODE/Contents/Developer"
           xcodebuild -version
+          # 24/12: the image no longer carries the Metal compiler ("missing Metal Toolchain")
+          xcrun metal --version >/dev/null 2>&1 || xcodebuild -downloadComponent MetalToolchain
       - name: PokiLauncher for the simulator
         run: |
           set -euo pipefail
