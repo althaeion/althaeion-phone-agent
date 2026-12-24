@@ -165,10 +165,8 @@ jobs:
           within 60 xcrun simctl io "$UDID" screenshot build/computer-wrong.png || true
           cp $C/seen.json build/computer-wrong.json
           within 30 xcrun simctl terminate "$UDID" $APP || true
-          xcrun simctl spawn "$UDID" defaults delete $APP althaeion.host || true
-          xcrun simctl spawn "$UDID" defaults delete $APP althaeion.pin || true
-          # 2. the right one
-          within 60 xcrun simctl launch "$UDID" $APP -althaeionLink "$(cat $C/link)" -althaeionHands YES -althaeion.screen YES -althaeion.photos YES
+          # 2. the right one (the app's own settings are out of reach of "defaults": it is told it has no computer yet)
+          within 60 xcrun simctl launch "$UDID" $APP -althaeionLink "$(cat $C/link)" -althaeion.host "" -althaeionHands YES -althaeion.screen YES -althaeion.photos YES
           for i in $(seq 1 24); do
             sleep 5
             [ "$i" = 3 ] && { within 60 xcrun simctl io "$UDID" screenshot build/computer-page.png || true; }
