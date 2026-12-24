@@ -309,6 +309,15 @@ struct ChatTopBar: View {
                         }
                 }
                 Spacer(minLength: 8)
+                // Althaeion, 24/12: the computer this iPhone is paired with, one tap from the home page.
+                if home {
+                    Button { ComputerLink.shared.shown = true } label: { glyph("desktopcomputer") }
+                        .buttonStyle(.plain)
+                        .glassSurface(in: Circle(), interactive: true)
+                        .accessibilityLabel(Text("My computer"))
+                        .accessibilityIdentifier("home.computer")
+                        .accessibilityShowsLargeContentViewer { Label("My computer", systemImage: "desktopcomputer") }
+                }
                 Button {
                     if home { homeTaps += 1 }
                     newConversation()

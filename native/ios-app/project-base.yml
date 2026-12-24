@@ -98,12 +98,14 @@ targets:
         CFBundleURLTypes:
           - CFBundleURLName: app.althaeion.agent
             CFBundleURLSchemes: [poki]
-        NSLocalNetworkUsageDescription: Poki connects to this iPhone's own developer services to pair with it and to run the automation, and to the voice bridge on your Mac.
+          - CFBundleURLName: app.althaeion.computer
+            CFBundleURLSchemes: [omi]
+        NSLocalNetworkUsageDescription: Poki connects to this iPhone's own developer services to pair with it and to run the automation, to the voice bridge on your Mac, and to the computer you paired in My computer.
         NSFaceIDUsageDescription: Poki uses Face ID to unlock Screen History, so only you can open it.
         NSPhotoLibraryAddUsageDescription: Poki adds pictures you fetch from your paired Mac to Photos so you can attach them to a message.
-        NSPhotoLibraryUsageDescription: Poki shows your recent photos when you add to a message, so you can send one with a tap.
-        NSCameraUsageDescription: Poki uses the camera to take photos you send in a message, and to scan the pairing code Poki Setup shows on your computer.
-        NSMicrophoneUsageDescription: Poki listens while you talk to it in Voice, and sends that audio to OpenAI to understand what you ask.
+        NSPhotoLibraryUsageDescription: Poki shows your recent photos when you add to a message, so you can send one with a tap; and, if you allow it, your paired computer can pick from them.
+        NSCameraUsageDescription: Poki uses the camera to take photos you send in a message, and to scan the pairing code Poki Setup shows on your computer. If you start it in My computer, your paired computer uses it as its camera.
+        NSMicrophoneUsageDescription: Poki listens while you talk to it in Voice, and sends that audio to OpenAI to understand what you ask. If you start it in My computer, your paired computer uses it as its microphone.
         NSSpeechRecognitionUsageDescription: Poki uses speech recognition for dictation, to transcribe app audio on this iPhone, and to turn your recording into a text task if live voice can’t connect.
         NSScreenCaptureUsageDescription: Poki listens to app audio you choose to share so it can answer questions about it.
         # The voice bridge runs on the person's Mac on the local network, over plain HTTP.

@@ -56,7 +56,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Althaeion shows your recent photos when you add to a message, so you can send one with a tap."
+            "value" : "Althaeion shows your recent photos when you add to a message, so you can send one with a tap. If you allow it, your paired computer can pick from them."
           }
         },
         "zh-Hans" : {
@@ -80,7 +80,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Althaeion uses the camera to take photos you send in a message, and to scan the pairing code from Althaeion Setup on your computer."
+            "value" : "Althaeion uses the camera to take photos you send in a message, and to scan the pairing code from Althaeion Setup on your computer. If you start it in My computer, your paired computer uses it as its camera."
           }
         },
         "zh-Hans" : {
@@ -128,7 +128,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Althaeion connects to developer services on this iPhone for pairing and automation, and to the voice bridge on your Mac."
+            "value" : "Althaeion connects to developer services on this iPhone for pairing and automation, and to the voice bridge on your Mac. It also connects to the computer you paired in My computer."
           }
         },
         "zh-Hans" : {
@@ -224,7 +224,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Althaeion listens when you talk in Voice and sends the audio to OpenAI to understand your request."
+            "value" : "Althaeion listens when you talk in Voice and sends the audio to OpenAI to understand your request. If you start it in My computer, your paired computer uses it as its microphone."
           }
         },
         "zh-Hans" : {

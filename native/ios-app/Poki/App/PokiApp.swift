@@ -409,6 +409,7 @@ struct RootView: View {
         // The welcome is an overlay in this window, so one alert serves it and the app.
         .modifier(LinkAskAlert())
         .modifier(MacPairingStatusBanner())
+        .modifier(ComputerPresenter(model: model))
         .onGeometryChange(for: CGFloat?.self) { geometry in
             let width = geometry.size.width
             guard width >= Self.regularSidebarWidth + 1 + Self.minimumChatWidth else { return nil }
@@ -509,6 +510,7 @@ struct RootView: View {
     }
 
     private func open(link url: URL) {
+        if url.scheme?.lowercased() == "omi" { ComputerLink.shared.open(link: url); return }
         if url.scheme == LoopbackShortcut.recoveryReturn.scheme, url.host() == LoopbackShortcut.recoveryReturn.host() {
             model.loopbackRecovery.returnedFromShortcut()
             return

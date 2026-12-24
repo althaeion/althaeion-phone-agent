@@ -14,8 +14,11 @@ Poki carries. It is not Poki and is not made or endorsed by the Poki project.
 3. **The Althaeion look (24/12).** Poki's Liquid Glass surfaces are flat panels with a fine edge, the message field and the
    cards in a double frame (`Poki/App/Glass.swift`); the home page has the ribbon of Althaeion's phone page
    (`Poki/HomeRibbon.mp4`, `Poki/Chat/HomeBackdrop.swift`) and the other pages are plain and neutral (`Tint` in
-   `Poki/App/Theme.swift`). Written on Windows: its syntax is checked, it has NOT been compiled yet.
-4. **Notices kept.** `LICENSE`, `THIRD_PARTY_NOTICES.md` and the copyright lines are unchanged.
+   `Poki/App/Theme.swift`). Compiled and run on an iOS simulator by the workflow `althaeion-test-iphone.yml`.
+4. **My computer (24/12).** `Poki/Althaeion/`: the page of the paired Althaeion computer in this app (QR code, pinned certificate, home
+   network), with ring, notifications, camera and microphone, and, only after a yes given here, this screen and the photos on the
+   computer. Our own code. Tested end to end on a simulator with a stand-in (`scripts/althaeion-mock-computer.mjs`).
+5. **Notices kept.** `LICENSE`, `THIRD_PARTY_NOTICES.md` and the copyright lines are unchanged.
 
 ## Still to do before a build is distributed (needs a Mac)
 

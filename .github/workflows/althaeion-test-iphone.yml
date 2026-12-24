@@ -136,6 +136,59 @@ jobs:
           need(steps.get("handoff_saved", {}).get("count", 0) >= 1, "the hand-off was saved as a session")
           sys.exit(1 if failures else 0)
           PY
+      - name: My computer (the paired computer, a stand-in)
+        if: success() || failure()
+        run: |
+          set -euo pipefail
+          APP=app.althaeion.agent; C=build/computer
+          test -d build/sim/Build/Products/Debug-iphonesimulator/Poki.app
+          within() { perl -e '$s = shift; $p = fork // die; if (!$p) { exec @ARGV or exit 127 } $SIG{ALRM} = sub { kill "KILL", $p; exit 124 }; alarm $s; waitpid $p, 0; exit($? >> 8)' "$@"; }
+          node scripts/althaeion-mock-computer.mjs $C > build/computer.log 2>&1 &
+          MOCK=$!
+          for i in $(seq 1 30); do [ -s $C/link ] && break; sleep 1; done
+          X="$(xcode-select -p)/Platforms/iPhoneSimulator.platform/Developer"
+          export SIMCTL_CHILD_POKI_SIMULATOR_DEVELOPER_DIR="$X" SIMCTL_CHILD_DYLD_FRAMEWORK_PATH="$X/Library/Frameworks:$X/Library/PrivateFrameworks" SIMCTL_CHILD_DYLD_LIBRARY_PATH="$X/usr/lib"
+          for p in microphone camera photos; do xcrun simctl privacy "$UDID" grant $p $APP || true; done
+          xcrun simctl spawn "$UDID" log stream --style compact --predicate 'process == "Poki"' > build/computer-app.log 2>&1 & LOGPID=$!
+          # 1. another certificate: nothing must reach the computer, not even the token
+          within 60 xcrun simctl terminate "$UDID" $APP || true
+          within 60 xcrun simctl launch "$UDID" $APP -althaeionLink "$(cat $C/wrong-link)" -althaeion.host "" || true
+          sleep 20
+          within 60 xcrun simctl io "$UDID" screenshot build/computer-wrong.png || true
+          cp $C/seen.json build/computer-wrong.json
+          within 30 xcrun simctl terminate "$UDID" $APP || true
+          xcrun simctl spawn "$UDID" defaults delete $APP althaeion.host || true
+          xcrun simctl spawn "$UDID" defaults delete $APP althaeion.pin || true
+          # 2. the right one
+          within 60 xcrun simctl launch "$UDID" $APP -althaeionLink "$(cat $C/link)" -althaeionHands YES -althaeion.screen YES -althaeion.photos YES
+          for i in $(seq 1 24); do
+            sleep 5
+            [ "$i" = 3 ] && { within 60 xcrun simctl io "$UDID" screenshot build/computer-page.png || true; }
+            node -e "const s=require('./$C/seen.json');process.exit(s.pictures>=12?0:1)" && break || true
+          done
+          within 60 xcrun simctl io "$UDID" screenshot build/computer-end.png || true
+          within 30 xcrun simctl terminate "$UDID" $APP || true
+          kill $MOCK $LOGPID 2>/dev/null || true
+          cat $C/seen.json
+          python3 - <<'PY'
+          import json, sys
+          s = json.load(open("build/computer/seen.json")); w = json.load(open("build/computer-wrong.json")); d = s["done"]; p = s["page"] or {}; bad = []
+          def need(ok, what):
+              print(("ok   " if ok else "FAIL ") + what)
+              if not ok: bad.append(what)
+          need(not w["page"] and not w["orders"] and not w["wrongToken"], "another certificate: nothing is sent")
+          need(p.get("app") is True and p.get("version"), "the page has the app beside it")
+          need(p.get("secure") is True, "the page is a secure context")
+          need(str(p.get("mic", "")).startswith("granted"), f"the page gets the microphone ({p.get('mic')})")
+          need(s["orders"][:3] == ["notif", "sonner", "taire"], f"the iPhone asks and receives ({s['orders']})")
+          need(d.get("2", {}).get("ok") and d.get("3", {}).get("ok"), "ring and stop are answered")
+          need(d.get("4", {}).get("ok") and len(d["4"].get("photos", [])) > 0 and d["4"]["photos"][0]["small"] > 200, "the photos are listed, with their pictures")
+          need(d.get("5", {}).get("ok") and p.get("order") == "camera", "the camera order opens the page")
+          need(d.get("6", {}).get("ok") is False, "an unknown order is refused in plain words")
+          need(d.get("7", {}).get("ok") is True and s["pictures"] >= 12, f"the screen reaches the computer ({s['pictures']} pictures, {s.get('reason')})")
+          need(s["gestures"] == ["home"], "a gesture came back")
+          sys.exit(1 if bad else 0)
+          PY
       - name: Summary
         if: always()
         run: |
@@ -155,5 +208,9 @@ jobs:
             build/agent-chat.log
             build/sessions-after.png
             build/sessions-after-20s.png
+            build/computer*.png
+            build/computer*.log
+            build/computer/*.jpg
+            build/computer/seen.json
             build/*.ips
 
