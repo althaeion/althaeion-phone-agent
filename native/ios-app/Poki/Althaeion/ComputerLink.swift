@@ -438,9 +438,13 @@ private enum PhotoShelf {
             let options = PHFetchOptions(); options.sortDescriptors = [NSSortDescriptor(key: "creationDate", ascending: false)]
             let all = PHAsset.fetchAssets(with: .image, options: options); var out: [[String: Any]] = []
             let asking = PHImageRequestOptions(); asking.isSynchronous = true; asking.resizeMode = .fast; asking.deliveryMode = .fastFormat; asking.isNetworkAccessAllowed = false
+            // A photo just taken has no ready-made miniature yet: the fast request then finds nothing (PHPhotosError 3303) — make one from the photo itself.
+            let making = PHImageRequestOptions(); making.isSynchronous = true; making.resizeMode = .fast; making.deliveryMode = .highQualityFormat; making.isNetworkAccessAllowed = false
             for i in start..<max(start, min(all.count, start + 40)) {
                 let asset = all.object(at: i), small = Small()
-                PHImageManager.default().requestImage(for: asset, targetSize: CGSize(width: 260, height: 260), contentMode: .aspectFill, options: asking) { image, _ in small.text = image?.jpegData(compressionQuality: 0.68)?.base64EncodedString() ?? "" }
+                for options in [asking, making] where small.text.isEmpty {
+                    PHImageManager.default().requestImage(for: asset, targetSize: CGSize(width: 260, height: 260), contentMode: .aspectFill, options: options) { image, _ in small.text = image?.jpegData(compressionQuality: 0.68)?.base64EncodedString() ?? "" }
+                }
                 out.append(["id": asset.localIdentifier, "nom": PHAssetResource.assetResources(for: asset).first?.originalFilename ?? "photo.jpg", "jpeg": small.text])
             }
             return ["ok": true, "photos": out, "suite": all.count > start + 40]
