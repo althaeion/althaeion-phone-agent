@@ -227,6 +227,9 @@ final class ComputerPageController: UIViewController, WKNavigationDelegate, WKUI
     private func movedPage() -> URL? { link.token.isEmpty ? nil : URL(string: "https://\(link.host)/#jeton=\(link.token)") }
 
     private func askNotifications() {
+        #if DEBUG
+        if UserDefaults.standard.bool(forKey: "althaeionHands") { return } // the end-to-end test: nobody is there to answer
+        #endif
         UNUserNotificationCenter.current().getNotificationSettings { s in if s.authorizationStatus == .notDetermined { UNUserNotificationCenter.current().requestAuthorization(options: [.alert, .sound, .badge]) { _, _ in } } }
     }
 

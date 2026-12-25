@@ -42,6 +42,8 @@ final class ComputerLink {
     @ObservationIgnored private var showing: Task<Void, Never>?
     @ObservationIgnored private var ringer: Ringer?
     @ObservationIgnored private let awake = KeepAlive()
+    /// While the computer watches: iOS would freeze this app as soon as another one is opened from the computer.
+    @ObservationIgnored private let awakeForScreen = KeepAlive()
     @ObservationIgnored private var session: PinnedSession?
     @ObservationIgnored private var searched = Date.distantPast
 
@@ -231,7 +233,7 @@ final class ComputerLink {
 
     private func startScreen() {
         guard showing == nil else { return }
-        screenShared = true
+        screenShared = true; try? awakeForScreen.start()
         notify("Your computer is seeing this iPhone", "Open Althaeion, My computer, to stop it.", id: "althaeion.screen")
         let hands = PhoneHands()
         showing = Task { [weak self] in
@@ -258,7 +260,7 @@ final class ComputerLink {
     }
 
     private func screenEnded() {
-        showing = nil; screenShared = false
+        showing = nil; screenShared = false; awakeForScreen.stop()
         UNUserNotificationCenter.current().removeDeliveredNotifications(withIdentifiers: ["althaeion.screen"])
     }
 
@@ -330,14 +332,20 @@ final class ComputerLink {
 }
 
 /// The token of this iPhone on the computer.
+@MainActor
 private enum ComputerToken {
+    /// Also kept for this run: a build without a signature has no Keychain, and the page gives the token again at the next opening.
+    private static var kept: String?
     private static let query: [String: Any] = [kSecClass as String: kSecClassGenericPassword, kSecAttrService as String: "app.althaeion.computer", kSecAttrAccount as String: "token"]
     static func read() -> String {
+        if let kept { return kept }
         var q = query; q[kSecReturnData as String] = true; var out: CFTypeRef?
         guard SecItemCopyMatching(q as CFDictionary, &out) == errSecSuccess, let d = out as? Data else { return "" }
-        return String(decoding: d, as: UTF8.self)
+        let value = String(decoding: d, as: UTF8.self); kept = value
+        return value
     }
     static func write(_ value: String) {
+        kept = value
         SecItemDelete(query as CFDictionary); guard !value.isEmpty else { return }
         var q = query; q[kSecValueData as String] = Data(value.utf8); q[kSecAttrAccessible as String] = kSecAttrAccessibleAfterFirstUnlockThisDeviceOnly
         SecItemAdd(q as CFDictionary, nil)

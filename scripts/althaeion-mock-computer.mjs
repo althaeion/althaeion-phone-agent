@@ -16,7 +16,7 @@ const print = new crypto.X509Certificate(fs.readFileSync(cert)).fingerprint256.r
 const token = crypto.randomBytes(24).toString('base64url'), seen = { ip, orders: [], done: {}, pictures: 0, gestures: [], page: null, wrongToken: 0, sait: '' };
 const save = () => fs.writeFileSync(path.join(D, 'seen.json'), JSON.stringify(seen, null, 1));
 const queue = [{ type: 'notif', appli: 'Mail', titre: 'Test', texte: 'From the computer' }, { type: 'sonner' }, { type: 'taire' }, { type: 'photos', debut: 0 }, { type: 'camera' }, { type: 'inconnu' }, { type: 'ecran' }].map((o, i) => ({ id: i + 1, ...o }));
-const PAGE = `<!doctype html><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>body{background:#000;color:#fff;font:20px -apple-system;padding:30px}</style><h1>Althaeion test page</h1><p id=t>…</p><script>
+const PAGE = `<!doctype html><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>body{background:#000;color:#fff;font:20px -apple-system;padding:30px}</style><h1>Althaeion test page</h1><p id=t>…</p><script>
 const say=(o)=>fetch('/test',{method:'POST',body:JSON.stringify(o)});const A=window.OmiApp;const t=(/jeton=([^&]+)/.exec(location.hash)||[])[1]||localStorage.t;if(t)localStorage.t=t;
 window.__telOrdre=(o)=>{say({order:o.type});document.getElementById('t').textContent='Asked for: '+o.type;return{ok:true}};window.__telReglages=()=>say({state:[A.partageEcran(),A.partagePhotos(),A.resteLie(),A.mainsActives()]});
 if(A&&t){A.lier(t);A.lierPC('02:00:00:00:00:01')}
